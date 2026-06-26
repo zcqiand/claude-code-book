@@ -1,0 +1,16 @@
+
+# 创建目录骨架
+mkdir -p my-plugin/.claude-plugin
+mkdir -p my-plugin/skills/hello
+
+# 编写 skills/hello/SKILL.md
+# ---
+# description: 用友好消息问候用户
+# ---
+# 用温暖的语气问候用户，询问今天有什么可以帮忙的。
+
+# 用 --plugin-dir 加载测试
+claude --plugin-dir ./my-plugin
+
+# 在 REPL 中调用技能
+# /my-plugin:hello

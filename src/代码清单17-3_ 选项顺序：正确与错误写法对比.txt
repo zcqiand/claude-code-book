@@ -1,0 +1,6 @@
+
+# 正确：选项在前，服务器名称在中间，命令参数在 -- 后
+claude mcp add --transport stdio --env DB_URL=xxx postgres -- npx -y @bytebase/dbhub
+
+# 错误：选项写在 -- 之后，会被当成服务器参数
+claude mcp add -- npx -y @bytebase/dbhub --transport stdio

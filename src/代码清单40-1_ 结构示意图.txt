@@ -1,0 +1,13 @@
+                      ▲
+                     / \
+                    / E2E \              ← 端到端: Testcontainers + 真实 PostgreSQL 16
+                   / 测试  \                (慢 / 少 / 高信心)
+                  /--------\
+                 / 集成测试  \           ← 集成: @SpringBootTest + H2 (状态机 + 审计)
+                /  Spring上下文\           (中速 / 中量)
+               /----------------\
+              /   单元测试        \      ← 单元: Service 层状态机逻辑 (无 Spring)
+             /   纯 Java + JUnit 5  \      (快 / 多 / 低成本)
+            /________________________\
+           /     契约测试 (前后端)        \  ← 契约: springdoc-openapi → openapi-typescript
+          /______________________________\    (CI 自动 diff)

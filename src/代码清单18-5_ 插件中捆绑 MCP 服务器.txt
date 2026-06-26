@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "database-tools": {
+      "type": "stdio",
+      "command": "${CLAUDE_PLUGIN_ROOT}/servers/db-server",
+      "env": {
+        "DB_URL": "${DB_URL}"
+      }
+    }
+  }
+}

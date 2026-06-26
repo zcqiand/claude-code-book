@@ -1,0 +1,1 @@
+SELECT COALESCE(SUM(amount), 0) FROM expense_report;     -- 返回 NUMERIC 类型

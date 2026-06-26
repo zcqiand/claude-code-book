@@ -1,0 +1,18 @@
+
+# 步骤 1：选一个真实小任务（30 分钟内可完成）
+# 比如加一个排序开关、修一个表单跳转 bug、拆一个 200 行的函数
+
+# 步骤 2：严格按四步走
+# Explore → 派子代理读代码，输出 200 字现状摘要
+# Plan → plan mode 出方案，至少做一轮反馈
+# Code → 退出 plan mode + acceptEdits，逐模块实现
+# Commit → 按 git log 风格写提交信息，推送
+
+# 步骤 3：做一次最佳实践审计
+ls .claude/
+# 检查是否有 CLAUDE.md、commands/、skills/、agents/
+# 检查 .claude/settings.json 是否入仓
+# 检查 settings.local.json 是否在 .gitignore 里
+
+# 步骤 4：创建一个周期性检查任务
+# 在 Claude REPL 中让 Claude 创建一个每天早上检查 CI 的任务

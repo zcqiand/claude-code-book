@@ -1,0 +1,4 @@
+请用 Explore 子代理（"very thorough"模式）在整个仓库里搜：
+- 所有定义了 useEffect 的组件
+- 它们的依赖数组里是否包含 props 字段
+最后只回传一份汇总表给我。

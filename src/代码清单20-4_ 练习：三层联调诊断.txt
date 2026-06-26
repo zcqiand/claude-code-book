@@ -1,0 +1,30 @@
+
+# 场景：deploy-helper 插件安装后 /deploy-helper:deploy 技能找不到
+
+# 步骤 1：检查插件加载状态
+# /plugin list
+# → 确认 deploy-helper 是否在列表中
+
+# 步骤 2：检查技能目录结构
+ls deploy-helper/skills/deploy/
+# → 确认 SKILL.md 存在
+cat deploy-helper/.claude-plugin/plugin.json | jq .
+# → 确认 capabilities.skills 包含 "deploy"
+
+# 步骤 3：检查 MCP 服务器状态
+claude mcp list
+# → 如果 deploy-helper 依赖 MCP 服务器，确认状态为 connected
+
+# 步骤 4：检查钩子注册
+# /hooks list
+# → 确认相关钩子已注册且 matcher 正确
+
+# 步骤 5：启用调试模式重试
+# $env:DEBUG = "hooks,mcp,plugin"   # PowerShell
+# claude
+# /deploy-helper:deploy
+# → 查看调试日志中的错误信息
+
+# 步骤 6：如果问题仍未解决，尝试重新加载
+# /reload-plugins
+# /deploy-helper:deploy

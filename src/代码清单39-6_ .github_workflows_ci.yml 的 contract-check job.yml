@@ -1,0 +1,20 @@
+contract-check:
+  runs-on: ubuntu-latest
+  needs: [backend]                  # 等 backend job 把 OpenAPI 文档打成 artifact
+  steps:
+    - uses: actions/download-artifact@v4
+      with:
+        name: openapi-spec
+        path: frontend/openapi.json
+    - uses: actions/checkout@v4
+    - uses: actions/setup-node@v4
+      with: { node-version: "20" }
+    - run: cd frontend && npm ci
+    - name: 生成 TypeScript 类型
+      run: npx openapi-typescript openapi.json -o src/api/types.generated.ts
+    - name: 对比类型是否有 drift
+      run: |
+        if ! diff -q src/api/types.ts src/api/types.generated.ts > /dev/null; then
+          echo "ERROR: OpenAPI 类型与 src/api/types.ts 不一致, 后端改了 Controller 字段?"
+          exit 1
+        fi

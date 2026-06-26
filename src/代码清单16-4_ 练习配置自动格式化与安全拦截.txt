@@ -1,0 +1,18 @@
+
+# 步骤 1：创建 Hook 脚本目录
+mkdir -p .claude/hooks
+
+# 步骤 2：创建安全拦截脚本（参考代码清单 16-2）
+# 保存到 .claude/hooks/safe-bash.sh
+# Windows 用户把 shell 改为 powershell
+
+# 步骤 3：创建自动格式化脚本
+# 保存到 .claude/hooks/auto-format.sh（按项目格式器调整）
+
+# 步骤 4：注册到 .claude/settings.json
+# 参考 代码清单 16-1 和 16-3 的配置合并
+
+# 步骤 5：验证
+# 在 Claude REPL 输入 /hooks 查看已注册 Hook
+# 让 Claude 跑 rm -rf /tmp/test → 应被阻断
+# 让 Claude 改一个 .ts 文件 → 应自动格式化

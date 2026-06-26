@@ -1,0 +1,32 @@
+
+# 步骤 1：创建市场目录结构
+# private-marketplace/
+# ├── index.json          # 插件索引（必须）
+# ├── plugins/
+# │   └── acme-tools-1.0.0.tar.gz
+# └── manifests/
+#     └── acme-tools.json
+
+# 步骤 2：打包插件
+cd my-plugin
+tar -czvf ../acme-tools-1.0.0.tar.gz --exclude='.git' --exclude='node_modules' .
+
+# 步骤 3：创建 index.json（格式如下）
+# {
+#   "version": "1.0",
+#   "plugins": [{
+#     "name": "acme-tools",
+#     "version": "1.0.0",
+#     "description": "团队工具集",
+#     "downloadUrl": "/plugins/acme-tools-1.0.0.tar.gz",
+#     "manifestUrl": "/manifests/acme-tools.json",
+#     "checksum": "sha256:abc123..."
+#   }]
+# }
+
+# 步骤 4：配置 Claude Code 使用私有市场
+# 在 settings.json 或 .claude/settings.json 中添加私有市场地址
+# 具体配置方式请参考 Claude Code 官方文档的最新说明
+
+# 步骤 5：安装私有市场中的插件
+/plugin install acme-tools

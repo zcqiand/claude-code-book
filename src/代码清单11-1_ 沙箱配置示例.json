@@ -1,0 +1,15 @@
+{
+  "sandbox": {
+    "enabled": true,
+    "failIfUnavailable": true,
+    "filesystem": {
+      "allowWrite": ["~/.kube", "/tmp/build"],
+      "denyWrite": ["/etc", "/usr/local/bin"],
+      "denyRead": ["~/.aws/credentials", "./secrets/**"]
+    },
+    "network": {
+      "allowedDomains": ["github.com", "api.example.com"],
+      "deniedDomains": ["internal.corp.example.com"]
+    }
+  }
+}

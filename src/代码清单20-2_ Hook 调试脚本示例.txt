@@ -1,0 +1,13 @@
+
+#!/bin/bash
+# 在脚本开头添加调试日志
+INPUT=$(cat)
+echo "$INPUT" >> /tmp/hook-debug.log
+
+# 然后继续正常逻辑
+COMMAND=$(echo "$INPUT" | jq -r '.tool_input.command // empty')
+if echo "$COMMAND" | grep -qE 'rm\s+-rf'; then
+  jq -n '{hookSpecificOutput: {permissionDecision: "deny"}}'
+  exit 2
+fi
+exit 0

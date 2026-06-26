@@ -1,0 +1,15 @@
+#!/bin/bash
+INPUT=$(cat)
+COMMAND=$(echo "$INPUT" | jq -r '.tool_input.command // empty')
+
+if echo "$COMMAND" | grep -qE 'rm\s+-rf|kubectl\s+delete|sudo\s+'; then
+  jq -n '{
+    hookSpecificOutput: {
+      hookEventName: "PreToolUse",
+      permissionDecision: "deny",
+      permissionDecisionReason: "高危命令已被 Hook 阻断"
+    }
+  }'
+  exit 2
+fi
+exit 0

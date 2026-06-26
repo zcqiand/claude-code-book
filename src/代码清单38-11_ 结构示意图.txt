@@ -1,0 +1,4 @@
+第 1 层: SecurityFilterChain -- URL 级 (哪些路径需要登录)
+第 2 层: @PreAuthorize -- 方法级 (哪些方法需要哪些权限)
+第 3 层: ExpensePermissionEvaluator -- 资源级 (权限是否作用于具体资源)
+第 4 层: 数据范围过滤 -- 查询级 (查出来的数据是否属于当前用户)

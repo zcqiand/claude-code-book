@@ -1,0 +1,22 @@
+
+# 步骤 1：添加一个 Filesystem MCP 服务器
+# --transport stdio 表示本地进程，--scope local 表示仅当前项目可见
+claude mcp add --transport stdio --scope local filesystem -- npx -y @modelcontextprotocol/server-filesystem /your/project/path
+
+# 步骤 2：验证连接状态
+claude mcp list
+# 确认 filesystem 服务器状态为 connected
+
+# 步骤 3：在 Claude REPL 中用自然语言操作
+# "列出 /your/project/path 下所有 .md 文件"
+
+# 步骤 4：添加 GitHub MCP 服务器
+# --scope project 让配置写入 .mcp.json 随仓库共享
+# 替换 YOUR_GITHUB_PAT 为你的实际 Token
+claude mcp add --scope project --transport http github https://api.githubcopilot.com/mcp/ --header "Authorization: Bearer YOUR_GITHUB_PAT"
+
+# 步骤 5：用自然语言操作 GitHub
+# "查看当前仓库最近 5 个 PR 的状态"
+
+# 步骤 6：清理（local 作用域的服务器可以安全删除）
+claude mcp remove filesystem

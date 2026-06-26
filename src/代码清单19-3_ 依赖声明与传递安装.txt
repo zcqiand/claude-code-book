@@ -1,0 +1,16 @@
+
+# 插件 A 的 plugin.json（声明依赖）
+# {
+#   "name": "my-database-plugin",
+#   "version": "1.0.0",
+#   "dependencies": {
+#     "mcpServers": { "postgres-tools": "^2.0.0" },
+#     "plugins": { "common-utils": "^1.0.0" }
+#   }
+# }
+
+# 安装 A 时自动安装传递依赖
+/plugin install my-database-plugin
+# → 安装 my-database-plugin@1.0.0
+# → 检测到依赖 common-utils，自动安装 common-utils@1.2.3
+# → 检测到依赖 postgres-tools MCP，自动配置

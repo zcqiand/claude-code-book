@@ -1,0 +1,8 @@
+
+# Bearer Token 认证（适合远程 API）
+claude mcp add --transport http github https://api.githubcopilot.com/mcp/ \
+  --header "Authorization: Bearer YOUR_GITHUB_PAT"
+
+# 环境变量认证（适合 stdio 本地工具）
+claude mcp add --transport stdio --env DB_URL=xxx db \
+  -- npx -y @bytebase/dbhub

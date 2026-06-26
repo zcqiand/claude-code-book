@@ -1,0 +1,9 @@
+<plugin>
+    <groupId>org.apache.maven.plugins</groupId>
+    <artifactId>maven-surefire-plugin</artifactId>
+    <configuration>
+        <forkCount>4</forkCount>                            <!-- 4 个 JVM 进程并行 -->
+        <reuseForks>true</reuseForks>                       <!-- 进程内复用线程 -->
+        <parallel>classes</parallel>                        <!-- 类级并行 -->
+    </configuration>
+</plugin>

@@ -1,0 +1,12 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/expense_dev
+  jpa:
+    hibernate.ddl-auto: validate
+  flyway:
+    enabled: true
+ocr:
+  use-claude: false                                    -- dev 默认 Tesseract
+im:
+  dingtalk:
+    webhook-url: ${DINGTALK_WEBHOOK_URL:}

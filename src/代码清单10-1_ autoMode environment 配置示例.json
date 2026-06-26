@@ -1,0 +1,11 @@
+{
+  "autoMode": {
+    "environment": [
+      "$defaults",
+      "Source control: github.com/acme-team and all repos under it",
+      "Trusted cloud buckets: s3://acme-build-artifacts, s3://acme-scratch",
+      "Trusted internal domains: *.internal.acme.com, api.acme.com",
+      "Key internal services: Jenkins at jenkins.acme.internal"
+    ]
+  }
+}

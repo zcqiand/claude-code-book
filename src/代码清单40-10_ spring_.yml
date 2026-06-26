@@ -1,0 +1,14 @@
+spring:
+  datasource:
+    url: ${SPRING_DATASOURCE_URL}                        -- 生产从环境变量读
+    username: ${SPRING_DATASOURCE_USERNAME}
+    password: ${SPRING_DATASOURCE_PASSWORD}
+  jpa:
+    hibernate.ddl-auto: validate                        -- 生产严格 validate（防 ddl-auto: update 误用）
+  flyway:
+    enabled: true
+ocr:
+  use-claude: true                                     -- 生产启用 claude-opus-4-7 视觉
+im:
+  dingtalk:
+    webhook-url: ${DINGTALK_WEBHOOK_URL}

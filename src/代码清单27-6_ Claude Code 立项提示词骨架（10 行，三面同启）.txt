@@ -1,0 +1,11 @@
+claude "基于 CLAUDE.md 的设计规则，为 text-adventure-rpg 生成 src 包骨架。
+
+1. 探索：先读 CLAUDE.md 与现有 src/（如有），确认技术栈 / 约定 / 危险操作三条基线。
+2. 计划：列出要生成的 12 个 Python 模块与 data/ 子目录，标注每模块的职责一句话。
+3. 生成：按计划创建以下文件：
+   - src/text_adventure_rpg/{__init__,__main__,game,engine,scenes,items,
+     npcs,persistence,validators,character,formulas,combat,narrative}.py
+   - src/text_adventure_rpg/data/{scenes,items,npcs,enemies}/ 各放一个最小 JSON
+   - pyproject.toml 声明 text-rpg 与 text-full-rpg 双入口
+4. 危险操作：删存档 / 改 data/ JSON / 改 engine.py 战斗循环 需我二次确认。
+约束：每段代码必须可运行，禁止 ... / pass / TODO 占位。"

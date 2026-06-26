@@ -1,0 +1,2018 @@
+[
+  {
+    "title": "代码清单1-1: macOS / Linux / WSL 安装命令",
+    "lang": "bash",
+    "chapter_file": "chapter-001.md",
+    "line": 148,
+    "extracted_file": "src\\代码清单1-1_ macOS _ Linux _ WSL 安装命令.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单1-2: Windows PowerShell 安装命令",
+    "lang": "powershell",
+    "chapter_file": "chapter-001.md",
+    "line": 154,
+    "extracted_file": "src\\代码清单1-2_ Windows PowerShell 安装命令.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单1-3: 验证安装",
+    "lang": "bash",
+    "chapter_file": "chapter-001.md",
+    "line": 162,
+    "extracted_file": "src\\代码清单1-3_ 验证安装.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单1-4: 练习：安装验证三步曲",
+    "lang": "bash",
+    "chapter_file": "chapter-001.md",
+    "line": 231,
+    "extracted_file": "src\\代码清单1-4_ 练习：安装验证三步曲.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单2-1: 第一次会话：给它一个简单任务",
+    "lang": "bash",
+    "chapter_file": "chapter-002.md",
+    "line": 102,
+    "extracted_file": "src\\代码清单2-1_ 第一次会话：给它一个简单任务.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单2-1: 编辑确认 diff 提示",
+    "lang": "text",
+    "chapter_file": "chapter-002.md",
+    "line": 133,
+    "extracted_file": "src\\代码清单2-1_ 编辑确认 diff 提示.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单2-2: 非交互模式示例",
+    "lang": "bash",
+    "chapter_file": "chapter-002.md",
+    "line": 163,
+    "extracted_file": "src\\代码清单2-2_ 非交互模式示例.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单2-3: 续接上一次会话",
+    "lang": "bash",
+    "chapter_file": "chapter-002.md",
+    "line": 194,
+    "extracted_file": "src\\代码清单2-3_ 续接上一次会话.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单2-4: 练习：第一次真实会话",
+    "lang": "bash",
+    "chapter_file": "chapter-002.md",
+    "line": 269,
+    "extracted_file": "src\\代码清单2-4_ 练习：第一次真实会话.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单2-5: 非交互模式练习",
+    "lang": "bash",
+    "chapter_file": "chapter-002.md",
+    "line": 291,
+    "extracted_file": "src\\代码清单2-5_ 非交互模式练习.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单3-1: 管道模式实用示例",
+    "lang": "bash",
+    "chapter_file": "chapter-003.md",
+    "line": 79,
+    "extracted_file": "src\\代码清单3-1_ 管道模式实用示例.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单3-2: claude 命令参数使用场景",
+    "lang": "bash",
+    "chapter_file": "chapter-003.md",
+    "line": 115,
+    "extracted_file": "src\\代码清单3-2_ claude 命令参数使用场景.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单3-3: 进入全屏模式",
+    "lang": "bash",
+    "chapter_file": "chapter-003.md",
+    "line": 148,
+    "extracted_file": "src\\代码清单3-3_ 进入全屏模式.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单3-4: 开启快速模式",
+    "lang": "bash",
+    "chapter_file": "chapter-003.md",
+    "line": 190,
+    "extracted_file": "src\\代码清单3-4_ 开启快速模式.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单3-5: 练习交互模式全体验",
+    "lang": "bash",
+    "chapter_file": "chapter-003.md",
+    "line": 261,
+    "extracted_file": "src\\代码清单3-5_ 练习交互模式全体验.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单3-6: 管道模式练习",
+    "lang": "bash",
+    "chapter_file": "chapter-003.md",
+    "line": 285,
+    "extracted_file": "src\\代码清单3-6_ 管道模式练习.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单4-1: 让 Claude Code 信任公司 CA 证书",
+    "lang": "bash",
+    "chapter_file": "chapter-004.md",
+    "line": 103,
+    "extracted_file": "src\\代码清单4-1_ 让 Claude Code 信任公司 CA 证书.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单4-2: claude doctor 输出示意",
+    "lang": "text",
+    "chapter_file": "chapter-004.md",
+    "line": 144,
+    "extracted_file": "src\\代码清单4-2_ claude doctor 输出示意.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单4-3: WSL2 性能优化：项目放 Linux 文件系统",
+    "lang": "bash",
+    "chapter_file": "chapter-004.md",
+    "line": 196,
+    "extracted_file": "src\\代码清单4-3_ WSL2 性能优化：项目放 Linux 文件系统.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单4-4: 练习：诊断工具全体验",
+    "lang": "bash",
+    "chapter_file": "chapter-004.md",
+    "line": 210,
+    "extracted_file": "src\\代码清单4-4_ 练习：诊断工具全体验.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单4-5: 最小启动检查脚本 check-env.sh",
+    "lang": "bash",
+    "chapter_file": "chapter-004.md",
+    "line": 229,
+    "extracted_file": "src\\代码清单4-5_ 最小启动检查脚本 check-env.sh.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单5-1: 练习上下文消耗全流程体验",
+    "lang": "bash",
+    "chapter_file": "chapter-005.md",
+    "line": 213,
+    "extracted_file": "src\\代码清单5-1_ 练习上下文消耗全流程体验.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单6-1: 用 /init 生成项目 CLAUDE.md",
+    "lang": "bash",
+    "chapter_file": "chapter-006.md",
+    "line": 96,
+    "extracted_file": "src\\代码清单6-1_ 用 _init 生成项目 CLAUDE.md.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单6-2: CLAUDE.md 中使用 @import",
+    "lang": "markdown",
+    "chapter_file": "chapter-006.md",
+    "line": 109,
+    "extracted_file": "src\\代码清单6-2_ CLAUDE.md 中使用 @import.md",
+    "source": null
+  },
+  {
+    "title": "代码清单6-3: 路径作用域 rule 文件",
+    "lang": "bash",
+    "chapter_file": "chapter-006.md",
+    "line": 124,
+    "extracted_file": "src\\代码清单6-3_ 路径作用域 rule 文件.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单6-4: 主动触发 auto memory 写入",
+    "lang": "bash",
+    "chapter_file": "chapter-006.md",
+    "line": 191,
+    "extracted_file": "src\\代码清单6-4_ 主动触发 auto memory 写入.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单6-5: 练习：记忆系统全流程",
+    "lang": "bash",
+    "chapter_file": "chapter-006.md",
+    "line": 257,
+    "extracted_file": "src\\代码清单6-5_ 练习：记忆系统全流程.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单7-1: 子代理定义文件示例",
+    "lang": "text",
+    "chapter_file": "chapter-007.md",
+    "line": 136,
+    "extracted_file": "src\\代码清单7-1_ 子代理定义文件示例.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单7-3: 团队协同的 .claude/ 提交策略",
+    "lang": "bash",
+    "chapter_file": "chapter-007.md",
+    "line": 173,
+    "extracted_file": "src\\代码清单7-3_ 团队协同的 .claude_ 提交策略.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单8-1: 练习：检查点与会话续接全流程",
+    "lang": "bash",
+    "chapter_file": "chapter-008.md",
+    "line": 152,
+    "extracted_file": "src\\代码清单8-1_ 练习：检查点与会话续接全流程.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单9-1: GitHub Actions 环境变量注入",
+    "lang": "yaml",
+    "chapter_file": "chapter-009.md",
+    "line": 71,
+    "extracted_file": "src\\代码清单9-1_ GitHub Actions 环境变量注入.yml",
+    "source": null
+  },
+  {
+    "title": "代码清单9-2: 批量环境变量设置脚本",
+    "lang": "bash",
+    "chapter_file": "chapter-009.md",
+    "line": 92,
+    "extracted_file": "src\\代码清单9-2_ 批量环境变量设置脚本.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单9-3: 练习：环境变量与模型配置全流程",
+    "lang": "bash",
+    "chapter_file": "chapter-009.md",
+    "line": 183,
+    "extracted_file": "src\\代码清单9-3_ 练习：环境变量与模型配置全流程.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单10-1: autoMode environment 配置示例",
+    "lang": "json",
+    "chapter_file": "chapter-010.md",
+    "line": 105,
+    "extracted_file": "src\\代码清单10-1_ autoMode environment 配置示例.json",
+    "source": null
+  },
+  {
+    "title": "代码清单10-2: allow 与 soft_deny 配置示例",
+    "lang": "json",
+    "chapter_file": "chapter-010.md",
+    "line": 127,
+    "extracted_file": "src\\代码清单10-2_ allow 与 soft_deny 配置示例.json",
+    "source": null
+  },
+  {
+    "title": "代码清单10-3: 练习：权限模式全流程",
+    "lang": "bash",
+    "chapter_file": "chapter-010.md",
+    "line": 197,
+    "extracted_file": "src\\代码清单10-3_ 练习：权限模式全流程.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单11-1: 沙箱配置示例",
+    "lang": "json",
+    "chapter_file": "chapter-011.md",
+    "line": 117,
+    "extracted_file": "src\\代码清单11-1_ 沙箱配置示例.json",
+    "source": null
+  },
+  {
+    "title": "代码清单11-2: 排除不适配的命令",
+    "lang": "json",
+    "chapter_file": "chapter-011.md",
+    "line": 157,
+    "extracted_file": "src\\代码清单11-2_ 排除不适配的命令.json",
+    "source": null
+  },
+  {
+    "title": "代码清单11-3: 练习：沙箱配置与验证",
+    "lang": "bash",
+    "chapter_file": "chapter-011.md",
+    "line": 224,
+    "extracted_file": "src\\代码清单11-3_ 练习：沙箱配置与验证.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单12-1: 创建commit消息命令",
+    "lang": "text",
+    "chapter_file": "chapter-012.md",
+    "line": 124,
+    "extracted_file": "src\\代码清单12-1_ 创建commit消息命令.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单12-2: 带参数的解释命令",
+    "lang": "text",
+    "chapter_file": "chapter-012.md",
+    "line": 146,
+    "extracted_file": "src\\代码清单12-2_ 带参数的解释命令.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单12-3: 练习四类命令走查与自定义命令创建",
+    "lang": "bash",
+    "chapter_file": "chapter-012.md",
+    "line": 194,
+    "extracted_file": "src\\代码清单12-3_ 练习四类命令走查与自定义命令创建.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单13-1: pr-summary的SKILL.md",
+    "lang": "text",
+    "chapter_file": "chapter-013.md",
+    "line": 132,
+    "extracted_file": "src\\代码清单13-1_ pr-summary的SKILL.md.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单13-2: 产品经理口径的自定义样式",
+    "lang": "text",
+    "chapter_file": "chapter-013.md",
+    "line": 238,
+    "extracted_file": "src\\代码清单13-2_ 产品经理口径的自定义样式.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单14-1: 显式指定子代理的对话指令",
+    "lang": "text",
+    "chapter_file": "chapter-014.md",
+    "line": 125,
+    "extracted_file": "src\\代码清单14-1_ 显式指定子代理的对话指令.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单14-2: 练习工具与子代理全流程",
+    "lang": "bash",
+    "chapter_file": "chapter-014.md",
+    "line": 203,
+    "extracted_file": "src\\代码清单14-2_ 练习工具与子代理全流程.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单15-1: 练习：四步工作流 + 最佳实践审计",
+    "lang": "text",
+    "chapter_file": "chapter-015.md",
+    "line": 147,
+    "extracted_file": "src\\代码清单15-1_ 练习：四步工作流 + 最佳实践审计.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单16-1: Hook三层配置结构",
+    "lang": "json",
+    "chapter_file": "chapter-016.md",
+    "line": 129,
+    "extracted_file": "src\\代码清单16-1_ Hook三层配置结构.json",
+    "source": null
+  },
+  {
+    "title": "代码清单16-2: safe-bash.sh PreToolUse安全拦截",
+    "lang": "text",
+    "chapter_file": "chapter-016.md",
+    "line": 171,
+    "extracted_file": "src\\代码清单16-2_ safe-bash.sh PreToolUse安全拦截.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单16-3: PostToolUse自动Prettier配置",
+    "lang": "json",
+    "chapter_file": "chapter-016.md",
+    "line": 197,
+    "extracted_file": "src\\代码清单16-3_ PostToolUse自动Prettier配置.json",
+    "source": null
+  },
+  {
+    "title": "代码清单16-4: 练习配置自动格式化与安全拦截",
+    "lang": "text",
+    "chapter_file": "chapter-016.md",
+    "line": 224,
+    "extracted_file": "src\\代码清单16-4_ 练习配置自动格式化与安全拦截.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单17-1: 添加 MCP 服务器的两种方式",
+    "lang": "text",
+    "chapter_file": "chapter-017.md",
+    "line": 59,
+    "extracted_file": "src\\代码清单17-1_ 添加 MCP 服务器的两种方式.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单17-2: 三种认证方式的配置示例",
+    "lang": "text",
+    "chapter_file": "chapter-017.md",
+    "line": 109,
+    "extracted_file": "src\\代码清单17-2_ 三种认证方式的配置示例.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单17-3: 选项顺序：正确与错误写法对比",
+    "lang": "text",
+    "chapter_file": "chapter-017.md",
+    "line": 124,
+    "extracted_file": "src\\代码清单17-3_ 选项顺序：正确与错误写法对比.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单17-4: 添加 PostgreSQL MCP 服务器",
+    "lang": "text",
+    "chapter_file": "chapter-017.md",
+    "line": 153,
+    "extracted_file": "src\\代码清单17-4_ 添加 PostgreSQL MCP 服务器.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单17-5: 添加 GitHub MCP 服务器（project 作用域）",
+    "lang": "text",
+    "chapter_file": "chapter-017.md",
+    "line": 163,
+    "extracted_file": "src\\代码清单17-5_ 添加 GitHub MCP 服务器（project 作用域）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单17-6: 练习：MCP 连接完整流程",
+    "lang": "text",
+    "chapter_file": "chapter-017.md",
+    "line": 198,
+    "extracted_file": "src\\代码清单17-6_ 练习：MCP 连接完整流程.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单18-1: Telegram Channel 完整配置流程",
+    "lang": "text",
+    "chapter_file": "chapter-018.md",
+    "line": 61,
+    "extracted_file": "src\\代码清单18-1_ Telegram Channel 完整配置流程.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单18-3: plugin.json 清单示例",
+    "lang": "text",
+    "chapter_file": "chapter-018.md",
+    "line": 122,
+    "extracted_file": "src\\代码清单18-3_ plugin.json 清单示例.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单18-4: 创建插件并测试",
+    "lang": "text",
+    "chapter_file": "chapter-018.md",
+    "line": 149,
+    "extracted_file": "src\\代码清单18-4_ 创建插件并测试.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单18-5: 插件中捆绑 MCP 服务器",
+    "lang": "text",
+    "chapter_file": "chapter-018.md",
+    "line": 174,
+    "extracted_file": "src\\代码清单18-5_ 插件中捆绑 MCP 服务器.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单18-6: 插件分发命令",
+    "lang": "text",
+    "chapter_file": "chapter-018.md",
+    "line": 224,
+    "extracted_file": "src\\代码清单18-6_ 插件分发命令.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单18-7: 练习：创建插件并配置 Channel",
+    "lang": "text",
+    "chapter_file": "chapter-018.md",
+    "line": 237,
+    "extracted_file": "src\\代码清单18-7_ 练习：创建插件并配置 Channel.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单19-1: 插件安装与更新命令",
+    "lang": "text",
+    "chapter_file": "chapter-019.md",
+    "line": 73,
+    "extracted_file": "src\\代码清单19-1_ 插件安装与更新命令.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单19-2: 搭建私有市场",
+    "lang": "text",
+    "chapter_file": "chapter-019.md",
+    "line": 145,
+    "extracted_file": "src\\代码清单19-2_ 搭建私有市场.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单19-3: 依赖声明与传递安装",
+    "lang": "text",
+    "chapter_file": "chapter-019.md",
+    "line": 209,
+    "extracted_file": "src\\代码清单19-3_ 依赖声明与传递安装.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单19-4: 依赖冲突的四种解决策略",
+    "lang": "text",
+    "chapter_file": "chapter-019.md",
+    "line": 281,
+    "extracted_file": "src\\代码清单19-4_ 依赖冲突的四种解决策略.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单19-5: 练习：搭建私有市场并管理依赖",
+    "lang": "text",
+    "chapter_file": "chapter-019.md",
+    "line": 331,
+    "extracted_file": "src\\代码清单19-5_ 练习：搭建私有市场并管理依赖.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单20-1: 调试模式启用命令",
+    "lang": "text",
+    "chapter_file": "chapter-020.md",
+    "line": 21,
+    "extracted_file": "src\\代码清单20-1_ 调试模式启用命令.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单20-2: Hook 调试脚本示例",
+    "lang": "text",
+    "chapter_file": "chapter-020.md",
+    "line": 83,
+    "extracted_file": "src\\代码清单20-2_ Hook 调试脚本示例.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单20-3: 插件目录结构验证",
+    "lang": "text",
+    "chapter_file": "chapter-020.md",
+    "line": 113,
+    "extracted_file": "src\\代码清单20-3_ 插件目录结构验证.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单20-4: 练习：三层联调诊断",
+    "lang": "text",
+    "chapter_file": "chapter-020.md",
+    "line": 190,
+    "extracted_file": "src\\代码清单20-4_ 练习：三层联调诊断.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单21-1: 手动代理循环（反例：你应该用 SDK 而不是这样写）",
+    "lang": "python",
+    "chapter_file": "chapter-021.md",
+    "line": 48,
+    "extracted_file": "src\\代码清单21-1_ 手动代理循环（反例：你应该用 SDK 而不是这样写）.py",
+    "source": null
+  },
+  {
+    "title": "代码清单21-2: Python SDK 最小代理示例",
+    "lang": "python",
+    "chapter_file": "chapter-021.md",
+    "line": 146,
+    "extracted_file": "src\\代码清单21-2_ Python SDK 最小代理示例.py",
+    "source": null
+  },
+  {
+    "title": "代码清单21-3: 安装 Python Agent SDK",
+    "lang": "bash",
+    "chapter_file": "chapter-021.md",
+    "line": 186,
+    "extracted_file": "src\\代码清单21-3_ 安装 Python Agent SDK.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单21-4: 安装 TypeScript Agent SDK",
+    "lang": "bash",
+    "chapter_file": "chapter-021.md",
+    "line": 199,
+    "extracted_file": "src\\代码清单21-4_ 安装 TypeScript Agent SDK.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单22-1: Python SDK 复杂工具定义",
+    "lang": "python",
+    "chapter_file": "chapter-022.md",
+    "line": 21,
+    "extracted_file": "src\\代码清单22-1_ Python SDK 复杂工具定义.py",
+    "source": null
+  },
+  {
+    "title": "代码清单22-2: TypeScript SDK 复杂工具定义",
+    "lang": "typescript",
+    "chapter_file": "chapter-022.md",
+    "line": 88,
+    "extracted_file": "src\\代码清单22-2_ TypeScript SDK 复杂工具定义.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单22-3: 工具内部权限校验",
+    "lang": "python",
+    "chapter_file": "chapter-022.md",
+    "line": 202,
+    "extracted_file": "src\\代码清单22-3_ 工具内部权限校验.py",
+    "source": null
+  },
+  {
+    "title": "代码清单22-4: 运行文件搜索代理",
+    "lang": "bash",
+    "chapter_file": "chapter-022.md",
+    "line": 310,
+    "extracted_file": "src\\代码清单22-4_ 运行文件搜索代理.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单23-1: Python SDK 流式输出",
+    "lang": "python",
+    "chapter_file": "chapter-023.md",
+    "line": 25,
+    "extracted_file": "src\\代码清单23-1_ Python SDK 流式输出.py",
+    "source": null
+  },
+  {
+    "title": "代码清单23-2: TypeScript SDK 流式输出",
+    "lang": "typescript",
+    "chapter_file": "chapter-023.md",
+    "line": 90,
+    "extracted_file": "src\\代码清单23-2_ TypeScript SDK 流式输出.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单23-3: 三层错误处理示例",
+    "lang": "python",
+    "chapter_file": "chapter-023.md",
+    "line": 171,
+    "extracted_file": "src\\代码清单23-3_ 三层错误处理示例.py",
+    "source": null
+  },
+  {
+    "title": "代码清单23-4: 记录流式事件时间戳",
+    "lang": "python",
+    "chapter_file": "chapter-023.md",
+    "line": 248,
+    "extracted_file": "src\\代码清单23-4_ 记录流式事件时间戳.py",
+    "source": null
+  },
+  {
+    "title": "代码清单24-1: Python SDK 会话保存与续接",
+    "lang": "python",
+    "chapter_file": "chapter-024.md",
+    "line": 19,
+    "extracted_file": "src\\代码清单24-1_ Python SDK 会话保存与续接.py",
+    "source": null
+  },
+  {
+    "title": "代码清单24-2: 无头模式代码审查脚本",
+    "lang": "python",
+    "chapter_file": "chapter-024.md",
+    "line": 135,
+    "extracted_file": "src\\代码清单24-2_ 无头模式代码审查脚本.py",
+    "source": null
+  },
+  {
+    "title": "代码清单24-3: CI 环境认证配置示例",
+    "lang": "bash",
+    "chapter_file": "chapter-024.md",
+    "line": 221,
+    "extracted_file": "src\\代码清单24-3_ CI 环境认证配置示例.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单24-4: 运行两步式审查",
+    "lang": "bash",
+    "chapter_file": "chapter-024.md",
+    "line": 253,
+    "extracted_file": "src\\代码清单24-4_ 运行两步式审查.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单25-1: 手动计时的反例（不要这样做）",
+    "lang": "python",
+    "chapter_file": "chapter-025.md",
+    "line": 19,
+    "extracted_file": "src\\代码清单25-1_ 手动计时的反例（不要这样做）.py",
+    "source": null
+  },
+  {
+    "title": "代码清单25-2: Python SDK 集成 OpenTelemetry 追踪",
+    "lang": "python",
+    "chapter_file": "chapter-025.md",
+    "line": 46,
+    "extracted_file": "src\\代码清单25-2_ Python SDK 集成 OpenTelemetry 追踪.py",
+    "source": null
+  },
+  {
+    "title": "代码清单25-3: TypeScript SDK 集成 OpenTelemetry 追踪",
+    "lang": "typescript",
+    "chapter_file": "chapter-025.md",
+    "line": 112,
+    "extracted_file": "src\\代码清单25-3_ TypeScript SDK 集成 OpenTelemetry 追踪.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单25-4: 使用 CostTracker 追踪代理运行成本",
+    "lang": "python",
+    "chapter_file": "chapter-025.md",
+    "line": 154,
+    "extracted_file": "src\\代码清单25-4_ 使用 CostTracker 追踪代理运行成本.py",
+    "source": null
+  },
+  {
+    "title": "代码清单25-5: 轮次级成本监控回调",
+    "lang": "python",
+    "chapter_file": "chapter-025.md",
+    "line": 230,
+    "extracted_file": "src\\代码清单25-5_ 轮次级成本监控回调.py",
+    "source": null
+  },
+  {
+    "title": "代码清单25-6: 启动 Jaeger 并运行带追踪的审查代理",
+    "lang": "bash",
+    "chapter_file": "chapter-025.md",
+    "line": 278,
+    "extracted_file": "src\\代码清单25-6_ 启动 Jaeger 并运行带追踪的审查代理.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单26-1: GitHub Actions 代码审查工作流",
+    "lang": "yaml",
+    "chapter_file": "chapter-026.md",
+    "line": 17,
+    "extracted_file": "src\\代码清单26-1_ GitHub Actions 代码审查工作流.yml",
+    "source": null
+  },
+  {
+    "title": "代码清单26-2: GitHub Actions 代码审查脚本",
+    "lang": "python",
+    "chapter_file": "chapter-026.md",
+    "line": 80,
+    "extracted_file": "src\\代码清单26-2_ GitHub Actions 代码审查脚本.py",
+    "source": null
+  },
+  {
+    "title": "代码清单26-3: 矩阵测试与代码审查组合工作流",
+    "lang": "yaml",
+    "chapter_file": "chapter-026.md",
+    "line": 189,
+    "extracted_file": "src\\代码清单26-3_ 矩阵测试与代码审查组合工作流.yml",
+    "source": null
+  },
+  {
+    "title": "代码清单26-4: GitLab CI 代码审查流水线",
+    "lang": "yaml",
+    "chapter_file": "chapter-026.md",
+    "line": 240,
+    "extracted_file": "src\\代码清单26-4_ GitLab CI 代码审查流水线.yml",
+    "source": null
+  },
+  {
+    "title": "代码清单26-5: 部署工作流的步骤",
+    "lang": "bash",
+    "chapter_file": "chapter-026.md",
+    "line": 373,
+    "extracted_file": "src\\代码清单26-5_ 部署工作流的步骤.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单26-5: 创建 GitLab CI 配置",
+    "lang": "bash",
+    "chapter_file": "chapter-026.md",
+    "line": 403,
+    "extracted_file": "src\\代码清单26-5_ 创建 GitLab CI 配置.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单27-2: text-adventure-rpg CLAUDE.md 骨架（项目宪法做三件事）",
+    "lang": "markdown",
+    "chapter_file": "chapter-027.md",
+    "line": 65,
+    "extracted_file": "src\\代码清单27-2_ text-adventure-rpg CLAUDE.md 骨架（项目宪法做三件事）.md",
+    "source": null
+  },
+  {
+    "title": "代码清单27-3: src 包布局与 12 个模块的职责（模块职责速查图）",
+    "lang": "text",
+    "chapter_file": "chapter-027.md",
+    "line": 109,
+    "extracted_file": "src\\代码清单27-3_ src 包布局与 12 个模块的职责（模块职责速查图）.txt",
+    "source": "code/text-adventure-rpg/src/text_adventure_rpg/formulas.py"
+  },
+  {
+    "title": "代码清单27-4: 伤害公式一行化（设计意图，详见第 30 章）",
+    "lang": "text",
+    "chapter_file": "chapter-027.md",
+    "line": 169,
+    "extracted_file": "src\\代码清单27-4_ 伤害公式一行化（设计意图，详见第 30 章）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单27-5: 立项产物最小验证（mkdir / git init / pip install + 入口启动）",
+    "lang": "bash",
+    "chapter_file": "chapter-027.md",
+    "line": 195,
+    "extracted_file": "src\\代码清单27-5_ 立项产物最小验证（mkdir _ git init _ pip install + 入口启动）.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单27-6: Claude Code 立项提示词骨架（10 行，三面同启）",
+    "lang": "text",
+    "chapter_file": "chapter-027.md",
+    "line": 207,
+    "extracted_file": "src\\代码清单27-6_ Claude Code 立项提示词骨架（10 行，三面同启）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单28-2: Agent Loop 主循环骨架",
+    "lang": "python",
+    "chapter_file": "chapter-028.md",
+    "line": 99,
+    "extracted_file": "src\\代码清单28-2_ Agent Loop 主循环骨架.py",
+    "source": "code/text-adventure-rpg/src/text_adventure_rpg/__main__.py"
+  },
+  {
+    "title": "代码清单28-3: Agent Loop 主循环骨架",
+    "lang": "python",
+    "chapter_file": "chapter-028.md",
+    "line": 116,
+    "extracted_file": "src\\代码清单28-3_ Agent Loop 主循环骨架.py",
+    "source": "code/text-adventure-rpg/src/text_adventure_rpg/__main__.py"
+  },
+  {
+    "title": "代码清单28-4: 森林↔密林往返 + NPC 重生 + undo 最小验证",
+    "lang": "bash",
+    "chapter_file": "chapter-028.md",
+    "line": 139,
+    "extracted_file": "src\\代码清单28-4_ 森林↔密林往返 + NPC 重生 + undo 最小验证.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单29-1: take_damage 的截断与返回",
+    "lang": "python",
+    "chapter_file": "chapter-029.md",
+    "line": 44,
+    "extracted_file": "src\\代码清单29-1_ take_damage 的截断与返回.py",
+    "source": "code/text-adventure-rpg/src/text_adventure_rpg/npcs.py"
+  },
+  {
+    "title": "代码清单29-2: _act_attack 里背包遍历取最大武器 break",
+    "lang": "python",
+    "chapter_file": "chapter-029.md",
+    "line": 61,
+    "extracted_file": "src\\代码清单29-2_ _act_attack 里背包遍历取最大武器 break.py",
+    "source": "code/text-adventure-rpg/src/text_adventure_rpg/engine.py"
+  },
+  {
+    "title": "代码清单29-3: 对话树设计草案（未来扩展示意，仓库当前未实现）",
+    "lang": "text",
+    "chapter_file": "chapter-029.md",
+    "line": 108,
+    "extracted_file": "src\\代码清单29-3_ 对话树设计草案（未来扩展示意，仓库当前未实现）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单29-4: 拾剑-两下击杀-北上-看新场景最小验证",
+    "lang": "bash",
+    "chapter_file": "chapter-029.md",
+    "line": 134,
+    "extracted_file": "src\\代码清单29-4_ 拾剑-两下击杀-北上-看新场景最小验证.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单30-1: calc_damage 一行化与算例（formulas.py 设计意图）",
+    "lang": "text",
+    "chapter_file": "chapter-030.md",
+    "line": 67,
+    "extracted_file": "src\\代码清单30-1_ calc_damage 一行化与算例（formulas.py 设计意图）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单30-2: Battle.attack 三行关键片段（combat.py 编排器定位）",
+    "lang": "python",
+    "chapter_file": "chapter-030.md",
+    "line": 89,
+    "extracted_file": "src\\代码清单30-2_ Battle.attack 三行关键片段（combat.py 编排器定位）.py",
+    "source": "code/text-adventure-rpg/src/text_adventure_rpg/combat.py"
+  },
+  {
+    "title": "代码清单30-3: _player_skill MP 不足降级片段（game.py 技能经济）",
+    "lang": "python",
+    "chapter_file": "chapter-030.md",
+    "line": 106,
+    "extracted_file": "src\\代码清单30-3_ _player_skill MP 不足降级片段（game.py 技能经济）.py",
+    "source": "code/text-adventure-rpg/src/text_adventure_rpg/game.py"
+  },
+  {
+    "title": "代码清单30-4: 战斗系统最小冒烟脚本",
+    "lang": "python",
+    "chapter_file": "chapter-030.md",
+    "line": 130,
+    "extracted_file": "src\\代码清单30-4_ 战斗系统最小冒烟脚本.py",
+    "source": "code/text-adventure-rpg/tests/test_smoke.py"
+  },
+  {
+    "title": "代码清单31-1: NarrationClient 协议",
+    "lang": "python",
+    "chapter_file": "chapter-031.md",
+    "line": 53,
+    "extracted_file": "src\\代码清单31-1_ NarrationClient 协议.py",
+    "source": "code/text-adventure-rpg/src/text_adventure_rpg/narrative.py"
+  },
+  {
+    "title": "代码清单31-2: Narrator 类——依赖注入 + 本地降级",
+    "lang": "python",
+    "chapter_file": "chapter-031.md",
+    "line": 68,
+    "extracted_file": "src\\代码清单31-2_ Narrator 类——依赖注入 + 本地降级.py",
+    "source": "code/text-adventure-rpg/src/text_adventure_rpg/narrative.py"
+  },
+  {
+    "title": "代码清单31-3: make_narrator 工厂函数",
+    "lang": "python",
+    "chapter_file": "chapter-031.md",
+    "line": 95,
+    "extracted_file": "src\\代码清单31-3_ make_narrator 工厂函数.py",
+    "source": "code/text-adventure-rpg/src/text_adventure_rpg/game.py"
+  },
+  {
+    "title": "代码清单31-4: 生产环境注入大模型客户端",
+    "lang": "python",
+    "chapter_file": "chapter-031.md",
+    "line": 103,
+    "extracted_file": "src\\代码清单31-4_ 生产环境注入大模型客户端.py",
+    "source": "code/text-adventure-rpg/src/text_adventure_rpg/game.py"
+  },
+  {
+    "title": "代码清单31-5: 本地降级断言",
+    "lang": "python",
+    "chapter_file": "chapter-031.md",
+    "line": 117,
+    "extracted_file": "src\\代码清单31-5_ 本地降级断言.py",
+    "source": "code/text-adventure-rpg/tests/test_smoke.py"
+  },
+  {
+    "title": "代码清单31-4: 测试注入 FakeClient（tests/test_narrative.py）",
+    "lang": "python",
+    "chapter_file": "chapter-031.md",
+    "line": 126,
+    "extracted_file": "src\\代码清单31-4_ 测试注入 FakeClient（tests_test_narrative.py）.py",
+    "source": "code/text-adventure-rpg/tests/test_narrative.py"
+  },
+  {
+    "title": "代码清单31-5: 验证叙事降级与注入",
+    "lang": "bash",
+    "chapter_file": "chapter-031.md",
+    "line": 162,
+    "extracted_file": "src\\代码清单31-5_ 验证叙事降级与注入.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单32-1: GameState 数据类",
+    "lang": "python",
+    "chapter_file": "chapter-032.md",
+    "line": 67,
+    "extracted_file": "src\\代码清单32-1_ GameState 数据类.py",
+    "source": "code/text-adventure-rpg/src/text_adventure_rpg/persistence.py"
+  },
+  {
+    "title": "代码清单32-2: save_game 原子写入",
+    "lang": "python",
+    "chapter_file": "chapter-032.md",
+    "line": 89,
+    "extracted_file": "src\\代码清单32-2_ save_game 原子写入.py",
+    "source": "code/text-adventure-rpg/src/text_adventure_rpg/persistence.py"
+  },
+  {
+    "title": "代码清单32-3: load_game 三异常分支",
+    "lang": "python",
+    "chapter_file": "chapter-032.md",
+    "line": 112,
+    "extracted_file": "src\\代码清单32-3_ load_game 三异常分支.py",
+    "source": "code/text-adventure-rpg/src/text_adventure_rpg/persistence.py"
+  },
+  {
+    "title": "代码清单32-4: auto_checkpoint 环形覆盖",
+    "lang": "python",
+    "chapter_file": "chapter-032.md",
+    "line": 138,
+    "extracted_file": "src\\代码清单32-4_ auto_checkpoint 环形覆盖.py",
+    "source": "code/text-adventure-rpg/src/text_adventure_rpg/persistence.py"
+  },
+  {
+    "title": "代码清单32-5: 往返测试 (tests/test_persistence.py)",
+    "lang": "python",
+    "chapter_file": "chapter-032.md",
+    "line": 156,
+    "extracted_file": "src\\代码清单32-5_ 往返测试 (tests_test_persistence.py).py",
+    "source": "code/text-adventure-rpg/tests/test_persistence.py"
+  },
+  {
+    "title": "代码清单32-6: 运行存档测试",
+    "lang": "bash",
+    "chapter_file": "chapter-032.md",
+    "line": 185,
+    "extracted_file": "src\\代码清单32-6_ 运行存档测试.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单33-1: Claude Code 可玩性测试提示词",
+    "lang": "text",
+    "chapter_file": "chapter-033.md",
+    "line": 66,
+    "extracted_file": "src\\代码清单33-1_ Claude Code 可玩性测试提示词.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单33-2: 性能分析脚本 (tests/test_profile.py)",
+    "lang": "python",
+    "chapter_file": "chapter-033.md",
+    "line": 89,
+    "extracted_file": "src\\代码清单33-2_ 性能分析脚本 (tests_test_profile.py).py",
+    "source": "code/text-adventure-rpg/tests/test_profile.py"
+  },
+  {
+    "title": "代码清单33-3: pyproject.toml 入口声明",
+    "lang": "toml",
+    "chapter_file": "chapter-033.md",
+    "line": 124,
+    "extracted_file": "src\\代码清单33-3_ pyproject.toml 入口声明.txt",
+    "source": "code/text-adventure-rpg/pyproject.toml"
+  },
+  {
+    "title": "代码清单33-4: 可玩性测试 + 性能分析 + 分发验证",
+    "lang": "bash",
+    "chapter_file": "chapter-033.md",
+    "line": 154,
+    "extracted_file": "src\\代码清单33-4_ 可玩性测试 + 性能分析 + 分发验证.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单34-1: expense_report 核心业务表",
+    "lang": "sql",
+    "chapter_file": "chapter-034.md",
+    "line": 188,
+    "extracted_file": "src\\代码清单34-1_ expense_report 核心业务表.sql",
+    "source": "code/expense-reimbursement/backend/src/main/resources/db/migration/V1__init_expense_report.sql"
+  },
+  {
+    "title": "代码清单34-2: approval_record 审批记录表",
+    "lang": "sql",
+    "chapter_file": "chapter-034.md",
+    "line": 206,
+    "extracted_file": "src\\代码清单34-2_ approval_record 审批记录表.sql",
+    "source": "code/expense-reimbursement/backend/src/main/resources/db/migration/V2__add_approval_record.sql"
+  },
+  {
+    "title": "代码清单34-3: approval_opinion LLM 审批意见表",
+    "lang": "sql",
+    "chapter_file": "chapter-034.md",
+    "line": 220,
+    "extracted_file": "src\\代码清单34-3_ approval_opinion LLM 审批意见表.sql",
+    "source": "code/expense-reimbursement/backend/src/main/resources/db/migration/V3__add_approval_opinion.sql"
+  },
+  {
+    "title": "代码清单34-4: ExpenseReport 实体",
+    "lang": "java",
+    "chapter_file": "chapter-034.md",
+    "line": 240,
+    "extracted_file": "src\\代码清单34-4_ ExpenseReport 实体.java",
+    "source": "code/expense-reimbursement/backend/src/main/java/com/zcqiand/expense/entity/ExpenseReport.java"
+  },
+  {
+    "title": "代码清单34-5: OpinionModelClient 接口",
+    "lang": "java",
+    "chapter_file": "chapter-034.md",
+    "line": 292,
+    "extracted_file": "src\\代码清单34-5_ OpinionModelClient 接口.java",
+    "source": "code/expense-reimbursement/backend/src/main/java/com/zcqiand/expense/service/OpinionModelClient.java"
+  },
+  {
+    "title": "代码清单34-6: AnthropicOpinionClient 实现",
+    "lang": "java",
+    "chapter_file": "chapter-034.md",
+    "line": 298,
+    "extracted_file": "src\\代码清单34-6_ AnthropicOpinionClient 实现.java",
+    "source": "code/expense-reimbursement/backend/src/main/java/com/zcqiand/expense/service/AnthropicOpinionClient.java"
+  },
+  {
+    "title": "代码清单34-7: docker compose 启动验证",
+    "lang": "bash",
+    "chapter_file": "chapter-034.md",
+    "line": 332,
+    "extracted_file": "src\\代码清单34-7_ docker compose 启动验证.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单35-1: Flyway V4__add_receipt.sql",
+    "lang": "sql",
+    "chapter_file": "chapter-035.md",
+    "line": 19,
+    "extracted_file": "src\\代码清单35-1_ Flyway V4__add_receipt.sql.sql",
+    "source": "code/expense-reimbursement/backend/src/main/resources/db/migration/V4__add_receipt.sql"
+  },
+  {
+    "title": "代码清单35-2: Flyway V5__add_audit_log.sql",
+    "lang": "sql",
+    "chapter_file": "chapter-035.md",
+    "line": 41,
+    "extracted_file": "src\\代码清单35-2_ Flyway V5__add_audit_log.sql.sql",
+    "source": "code/expense-reimbursement/backend/src/main/resources/db/migration/V5__add_audit_log.sql"
+  },
+  {
+    "title": "代码清单35-3: ApprovalLevel 枚举 + ApprovalRecord 实体",
+    "lang": "java",
+    "chapter_file": "chapter-035.md",
+    "line": 61,
+    "extracted_file": "src\\代码清单35-3_ ApprovalLevel 枚举 + ApprovalRecord 实体.java",
+    "source": "code/expense-reimbursement/backend/src/main/java/com/zcqiand/expense/entity/ApprovalRecord.java"
+  },
+  {
+    "title": "代码清单35-4: ApprovalOpinion 实体（与 LLM 审批意见绑定）",
+    "lang": "java",
+    "chapter_file": "chapter-035.md",
+    "line": 100,
+    "extracted_file": "src\\代码清单35-4_ ApprovalOpinion 实体（与 LLM 审批意见绑定）.java",
+    "source": "code/expense-reimbursement/backend/src/main/java/com/zcqiand/expense/dto/ApprovalOpinion.java"
+  },
+  {
+    "title": "代码清单35-5: Receipt + AuditLog 实体",
+    "lang": "java",
+    "chapter_file": "chapter-035.md",
+    "line": 136,
+    "extracted_file": "src\\代码清单35-5_ Receipt + AuditLog 实体.java",
+    "source": "code/expense-reimbursement/backend/src/main/java/com/zcqiand/expense/entity/AuditLog.java"
+  },
+  {
+    "title": "代码清单35-6: 5 个 Spring Data JPA Repository 接口",
+    "lang": "java",
+    "chapter_file": "chapter-035.md",
+    "line": 240,
+    "extracted_file": "src\\代码清单35-6_ 5 个 Spring Data JPA Repository 接口.java",
+    "source": "code/expense-reimbursement/docs/book-examples/chapter-035/code-listing-35-6-5-个-Spring-Data-JPA-Repository-接口.java"
+  },
+  {
+    "title": "代码清单35-7: AuditLogService -- 只追加的写入模式",
+    "lang": "java",
+    "chapter_file": "chapter-035.md",
+    "line": 279,
+    "extracted_file": "src\\代码清单35-7_ AuditLogService -- 只追加的写入模式.java",
+    "source": "code/expense-reimbursement/docs/book-examples/shared/AuditLogService.java"
+  },
+  {
+    "title": "代码清单35-8: @Query JPQL 与原生 SQL 的选择",
+    "lang": "java",
+    "chapter_file": "chapter-035.md",
+    "line": 318,
+    "extracted_file": "src\\代码清单35-8_ @Query JPQL 与原生 SQL 的选择.java",
+    "source": "code/expense-reimbursement/docs/book-examples/chapter-035/code-listing-35-8-@Query-JPQL-与原生-SQL-的选择.java"
+  },
+  {
+    "title": "代码清单35-9: seed.sql -- 4 测试用户 + 1 完整审批流",
+    "lang": "sql",
+    "chapter_file": "chapter-035.md",
+    "line": 337,
+    "extracted_file": "src\\代码清单35-9_ seed.sql -- 4 测试用户 + 1 完整审批流.sql",
+    "source": "code/expense-reimbursement/docs/book-examples/chapter-035/code-listing-35-9-seed.sql----4-测试用户-+-1-完整审批流.sql"
+  },
+  {
+    "title": "代码清单35-10: docker compose 验证 5 张表 + 数据关联",
+    "lang": "bash",
+    "chapter_file": "chapter-035.md",
+    "line": 366,
+    "extracted_file": "src\\代码清单35-10_ docker compose 验证 5 张表 + 数据关联.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单35-11: 三表按 report_id 查全量子记录",
+    "lang": "java",
+    "chapter_file": "chapter-035.md",
+    "line": 397,
+    "extracted_file": "src\\代码清单35-11_ 三表按 report_id 查全量子记录.java",
+    "source": "code/expense-reimbursement/docs/book-examples/chapter-035/code-listing-35-11-三表按-report_id-查全量子记录.java"
+  },
+  {
+    "title": "代码清单35-12: AuditLog 按 actor + 时间窗口查",
+    "lang": "java",
+    "chapter_file": "chapter-035.md",
+    "line": 407,
+    "extracted_file": "src\\代码清单35-12_ AuditLog 按 actor + 时间窗口查.java",
+    "source": "code/expense-reimbursement/backend/src/main/java/com/zcqiand/expense/entity/AuditLog.java"
+  },
+  {
+    "title": "代码清单35-13: 经理查自己部门待审单 + 财务查所有待打款单",
+    "lang": "java",
+    "chapter_file": "chapter-035.md",
+    "line": 416,
+    "extracted_file": "src\\代码清单35-13_ 经理查自己部门待审单 + 财务查所有待打款单.java",
+    "source": "code/expense-reimbursement/docs/book-examples/chapter-035/code-listing-35-13-经理查自己部门待审单-+-财务查所有待打款单.java"
+  },
+  {
+    "title": "代码清单35-14: -- 查 claude-opus-4-7 生成的所有审批",
+    "lang": "sql",
+    "chapter_file": "chapter-035.md",
+    "line": 433,
+    "extracted_file": "src\\代码清单35-14_ -- 查 claude-opus-4-7 生成的所有审批.sql",
+    "source": "code/expense-reimbursement/docs/book-examples/chapter-035/code-listing-35-14-查-claude-opus-4-7-生成的所有审批.sql"
+  },
+  {
+    "title": "代码清单35-15: 已打款金额按部门聚合（财务对账用）",
+    "lang": "java",
+    "chapter_file": "chapter-035.md",
+    "line": 446,
+    "extracted_file": "src\\代码清单35-15_ 已打款金额按部门聚合（财务对账用）.java",
+    "source": "code/expense-reimbursement/docs/book-examples/chapter-035/code-listing-35-14-已打款金额按部门聚合-财务对账用.java"
+  },
+  {
+    "title": "代码清单35-16: ExpenseReportRepositoryTest 三段式",
+    "lang": "java",
+    "chapter_file": "chapter-035.md",
+    "line": 479,
+    "extracted_file": "src\\代码清单35-16_ ExpenseReportRepositoryTest 三段式.java",
+    "source": "code/expense-reimbursement/backend/src/main/java/com/zcqiand/expense/repository/ExpenseReportRepository.java"
+  },
+  {
+    "title": "代码清单35-17: 5 个 Repository 测试覆盖",
+    "lang": "bash",
+    "chapter_file": "chapter-035.md",
+    "line": 544,
+    "extracted_file": "src\\代码清单35-17_ 5 个 Repository 测试覆盖.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单36-1: 反例 -- if-else 状态机（禁止）",
+    "lang": "java",
+    "chapter_file": "chapter-036.md",
+    "line": 18,
+    "extracted_file": "src\\代码清单36-1_ 反例 -- if-else 状态机（禁止）.java",
+    "source": "code/expense-reimbursement/docs/book-examples/chapter-036/code-listing-36-1-反例----if-else-状态机-禁止.java"
+  },
+  {
+    "title": "代码清单36-2: ExpenseStatusMachine 状态流转表",
+    "lang": "java",
+    "chapter_file": "chapter-036.md",
+    "line": 34,
+    "extracted_file": "src\\代码清单36-2_ ExpenseStatusMachine 状态流转表.java",
+    "source": "code/expense-reimbursement/docs/book-examples/chapter-036/code-listing-36-2-ExpenseStatusMachine-状态流转表.java"
+  },
+  {
+    "title": "代码清单36-3: ExpenseService -- 提交/撤回",
+    "lang": "java",
+    "chapter_file": "chapter-036.md",
+    "line": 61,
+    "extracted_file": "src\\代码清单36-3_ ExpenseService -- 提交_撤回.java",
+    "source": "code/expense-reimbursement/backend/src/main/java/com/zcqiand/expense/service/ExpenseService.java"
+  },
+  {
+    "title": "代码清单36-4: 事件订阅模式解耦通知与业务",
+    "lang": "java",
+    "chapter_file": "chapter-036.md",
+    "line": 218,
+    "extracted_file": "src\\代码清单36-4_ 事件订阅模式解耦通知与业务.java",
+    "source": "code/expense-reimbursement/docs/book-examples/chapter-036/code-listing-36-4-事件订阅模式解耦通知与业务.java"
+  },
+  {
+    "title": "代码清单36-5: ApprovalService -- 经理/财务审批",
+    "lang": "java",
+    "chapter_file": "chapter-036.md",
+    "line": 252,
+    "extracted_file": "src\\代码清单36-5_ ApprovalService -- 经理_财务审批.java",
+    "source": "code/expense-reimbursement/docs/book-examples/shared/ApprovalService.java"
+  },
+  {
+    "title": "代码清单36-6: ApprovalService.approveAsDirectorFinance（金额 ≥ 1000 第二级）",
+    "lang": "java",
+    "chapter_file": "chapter-036.md",
+    "line": 316,
+    "extracted_file": "src\\代码清单36-6_ ApprovalService.approveAsDirectorFinance（金额 ≥ 1000 第二级）.java",
+    "source": "code/expense-reimbursement/backend/src/main/java/com/zcqiand/expense/service/ExpenseService.java"
+  },
+  {
+    "title": "代码清单36-7: reject / markAsPaid",
+    "lang": "java",
+    "chapter_file": "chapter-036.md",
+    "line": 370,
+    "extracted_file": "src\\代码清单36-7_ reject _ markAsPaid.java",
+    "source": "code/expense-reimbursement/docs/book-examples/chapter-036/code-listing-36-7-reject-markAsPaid.java"
+  },
+  {
+    "title": "代码清单36-8: ApprovalOpinionService -- LLM 集成",
+    "lang": "java",
+    "chapter_file": "chapter-036.md",
+    "line": 478,
+    "extracted_file": "src\\代码清单36-8_ ApprovalOpinionService -- LLM 集成.java",
+    "source": "code/expense-reimbursement/backend/src/main/java/com/zcqiand/expense/service/ApprovalOpinionService.java"
+  },
+  {
+    "title": "代码清单36-9: 解析 + 验证 + 修复循环",
+    "lang": "java",
+    "chapter_file": "chapter-036.md",
+    "line": 527,
+    "extracted_file": "src\\代码清单36-9_ 解析 + 验证 + 修复循环.java",
+    "source": "code/expense-reimbursement/docs/book-examples/chapter-036/code-listing-36-9-解析-+-验证-+-修复循环.java"
+  },
+  {
+    "title": "代码清单36-10: buildPrompt 三段式 prompt 构造",
+    "lang": "java",
+    "chapter_file": "chapter-036.md",
+    "line": 557,
+    "extracted_file": "src\\代码清单36-10_ buildPrompt 三段式 prompt 构造.java",
+    "source": "code/expense-reimbursement/docs/book-examples/chapter-036/code-listing-36-10-buildPrompt-三段式-prompt-构造.java"
+  },
+  {
+    "title": "代码清单36-11: ApprovalOpinionServiceTest -- @MockBean 替换真实 LLM",
+    "lang": "java",
+    "chapter_file": "chapter-036.md",
+    "line": 597,
+    "extracted_file": "src\\代码清单36-11_ ApprovalOpinionServiceTest -- @MockBean 替换真实 LLM.java",
+    "source": "code/expense-reimbursement/backend/src/main/java/com/zcqiand/expense/service/ApprovalOpinionService.java"
+  },
+  {
+    "title": "代码清单36-12: 命令执行示例",
+    "lang": "bash",
+    "chapter_file": "chapter-036.md",
+    "line": 683,
+    "extracted_file": "src\\代码清单36-12_ 命令执行示例.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单36-13: 审计写入验证（assertAuditLogged 工具方法）",
+    "lang": "java",
+    "chapter_file": "chapter-036.md",
+    "line": 736,
+    "extracted_file": "src\\代码清单36-13_ 审计写入验证（assertAuditLogged 工具方法）.java",
+    "source": "code/expense-reimbursement/backend/src/main/java/com/zcqiand/expense/entity/AuditLog.java"
+  },
+  {
+    "title": "代码清单37-1: OcrClient 接口",
+    "lang": "java",
+    "chapter_file": "chapter-037.md",
+    "line": 46,
+    "extracted_file": "src\\代码清单37-1_ OcrClient 接口.java",
+    "source": "code/expense-reimbursement/backend/src/main/java/com/zcqiand/expense/service/OcrClient.java"
+  },
+  {
+    "title": "代码清单37-2: TesseractOcrClient",
+    "lang": "java",
+    "chapter_file": "chapter-037.md",
+    "line": 80,
+    "extracted_file": "src\\代码清单37-2_ TesseractOcrClient.java",
+    "source": "code/expense-reimbursement/backend/src/main/java/com/zcqiand/expense/service/TesseractOcrClient.java"
+  },
+  {
+    "title": "代码清单37-3: MockOcrClient -- 测试用固定结果",
+    "lang": "java",
+    "chapter_file": "chapter-037.md",
+    "line": 115,
+    "extracted_file": "src\\代码清单37-3_ MockOcrClient -- 测试用固定结果.java",
+    "source": "code/expense-reimbursement/backend/src/main/java/com/zcqiand/expense/service/MockOcrClient.java"
+  },
+  {
+    "title": "代码清单37-4: ClaudeVisionOcrClient（claude-opus-4-7 视觉）-- 仅启用时生效",
+    "lang": "java",
+    "chapter_file": "chapter-037.md",
+    "line": 138,
+    "extracted_file": "src\\代码清单37-4_ ClaudeVisionOcrClient（claude-opus-4-7 视觉）-- 仅启用时生效.java",
+    "source": "code/expense-reimbursement/backend/src/main/java/com/zcqiand/expense/service/OcrClient.java"
+  },
+  {
+    "title": "代码清单37-5: OcrService 识别 + 校验 + 重试 + 降级",
+    "lang": "java",
+    "chapter_file": "chapter-037.md",
+    "line": 179,
+    "extracted_file": "src\\代码清单37-5_ OcrService 识别 + 校验 + 重试 + 降级.java",
+    "source": "code/expense-reimbursement/backend/src/main/java/com/zcqiand/expense/service/OcrService.java"
+  },
+  {
+    "title": "代码清单37-6: ReceiptService -- MultipartFile 上传",
+    "lang": "java",
+    "chapter_file": "chapter-037.md",
+    "line": 254,
+    "extracted_file": "src\\代码清单37-6_ ReceiptService -- MultipartFile 上传.java",
+    "source": "code/expense-reimbursement/docs/book-examples/shared/ReceiptService.java"
+  },
+  {
+    "title": "代码清单37-7: 多语言 OCR 适配",
+    "lang": "java",
+    "chapter_file": "chapter-037.md",
+    "line": 316,
+    "extracted_file": "src\\代码清单37-7_ 多语言 OCR 适配.java",
+    "source": "code/expense-reimbursement/docs/book-examples/chapter-037/code-listing-37-7-多语言-OCR-适配.java"
+  },
+  {
+    "title": "代码清单37-8: Dockerfile 多语言 OCR",
+    "lang": "dockerfile",
+    "chapter_file": "chapter-037.md",
+    "line": 337,
+    "extracted_file": "src\\代码清单37-8_ Dockerfile 多语言 OCR.dockerfile",
+    "source": "code/expense-reimbursement/docs/book-examples/chapter-037/code-listing-37-8-Dockerfile-多语言-OCR.dockerfile"
+  },
+  {
+    "title": "代码清单37-9: docker-compose.yml 持久化卷",
+    "lang": "yaml",
+    "chapter_file": "chapter-037.md",
+    "line": 346,
+    "extracted_file": "src\\代码清单37-9_ docker-compose.yml 持久化卷.yml",
+    "source": "code/expense-reimbursement/docs/book-examples/chapter-037/code-listing-37-9-docker-compose.yml-持久化卷.yml"
+  },
+  {
+    "title": "代码清单37-10: ReceiptServiceTest 三层防御测试",
+    "lang": "java",
+    "chapter_file": "chapter-037.md",
+    "line": 360,
+    "extracted_file": "src\\代码清单37-10_ ReceiptServiceTest 三层防御测试.java",
+    "source": "code/expense-reimbursement/docs/book-examples/shared/ReceiptService.java"
+  },
+  {
+    "title": "代码清单37-11: EmailNotifier",
+    "lang": "java",
+    "chapter_file": "chapter-037.md",
+    "line": 422,
+    "extracted_file": "src\\代码清单37-11_ EmailNotifier.java",
+    "source": "code/expense-reimbursement/docs/book-examples/shared/EmailNotifier.java"
+  },
+  {
+    "title": "代码清单37-12: IMNotifier",
+    "lang": "java",
+    "chapter_file": "chapter-037.md",
+    "line": 458,
+    "extracted_file": "src\\代码清单37-12_ IMNotifier.java",
+    "source": "code/expense-reimbursement/docs/book-examples/shared/IMNotifier.java"
+  },
+  {
+    "title": "代码清单37-13: ApprovalService 触发通知（接续第 36 章）",
+    "lang": "java",
+    "chapter_file": "chapter-037.md",
+    "line": 486,
+    "extracted_file": "src\\代码清单37-13_ ApprovalService 触发通知（接续第 36 章）.java",
+    "source": "code/expense-reimbursement/backend/src/main/java/com/zcqiand/expense/service/ExpenseService.java"
+  },
+  {
+    "title": "代码清单37-14: 通知收件人权限过滤",
+    "lang": "java",
+    "chapter_file": "chapter-037.md",
+    "line": 518,
+    "extracted_file": "src\\代码清单37-14_ 通知收件人权限过滤.java",
+    "source": "code/expense-reimbursement/docs/book-examples/chapter-037/code-listing-37-14-通知收件人权限过滤.java"
+  },
+  {
+    "title": "代码清单37-15: 通知去重表",
+    "lang": "java",
+    "chapter_file": "chapter-037.md",
+    "line": 533,
+    "extracted_file": "src\\代码清单37-15_ 通知去重表.java",
+    "source": "code/expense-reimbursement/docs/book-examples/chapter-037/code-listing-37-15-通知去重表.java"
+  },
+  {
+    "title": "代码清单37-16: HTML 邮件模板（带",
+    "lang": "java",
+    "chapter_file": "chapter-037.md",
+    "line": 552,
+    "extracted_file": "src\\代码清单37-16_ HTML 邮件模板（带.java",
+    "source": "code/expense-reimbursement/docs/book-examples/chapter-037/code-listing-37-16-HTML-邮件模板-带.java"
+  },
+  {
+    "title": "代码清单37-17: 钉钉 markdown 卡片",
+    "lang": "java",
+    "chapter_file": "chapter-037.md",
+    "line": 594,
+    "extracted_file": "src\\代码清单37-17_ 钉钉 markdown 卡片.java",
+    "source": "code/expense-reimbursement/docs/book-examples/chapter-037/code-listing-37-17-钉钉-markdown-卡片.java"
+  },
+  {
+    "title": "代码清单37-18: Spring Retry 重试 + 降级",
+    "lang": "java",
+    "chapter_file": "chapter-037.md",
+    "line": 629,
+    "extracted_file": "src\\代码清单37-18_ Spring Retry 重试 + 降级.java",
+    "source": "code/expense-reimbursement/docs/book-examples/chapter-037/code-listing-37-18-Spring-Retry-重试-+-降级.java"
+  },
+  {
+    "title": "代码清单37-19: 日终跑批补发任务",
+    "lang": "java",
+    "chapter_file": "chapter-037.md",
+    "line": 652,
+    "extracted_file": "src\\代码清单37-19_ 日终跑批补发任务.java",
+    "source": "code/expense-reimbursement/docs/book-examples/chapter-037/code-listing-37-19-日终跑批补发任务.java"
+  },
+  {
+    "title": "代码清单37-20: 命令执行示例",
+    "lang": "bash",
+    "chapter_file": "chapter-037.md",
+    "line": 678,
+    "extracted_file": "src\\代码清单37-20_ 命令执行示例.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单37-21: OCR + 通知 E2E 集成测试",
+    "lang": "java",
+    "chapter_file": "chapter-037.md",
+    "line": 700,
+    "extracted_file": "src\\代码清单37-21_ OCR + 通知 E2E 集成测试.java",
+    "source": "code/expense-reimbursement/docs/book-examples/chapter-037/code-listing-37-20-OCR-+-通知-E2E-集成测试.java"
+  },
+  {
+    "title": "代码清单38-1: Float vs BigDecimal 精度对比",
+    "lang": "java",
+    "chapter_file": "chapter-038.md",
+    "line": 17,
+    "extracted_file": "src\\代码清单38-1_ Float vs BigDecimal 精度对比.java",
+    "source": "code/expense-reimbursement/docs/book-examples/chapter-038/code-listing-38-1-Float-vs-BigDecimal-精度对比.java"
+  },
+  {
+    "title": "代码清单38-2: Float 字段在 JPA 里的精度丢失",
+    "lang": "java",
+    "chapter_file": "chapter-038.md",
+    "line": 34,
+    "extracted_file": "src\\代码清单38-2_ Float 字段在 JPA 里的精度丢失.java",
+    "source": "code/expense-reimbursement/docs/book-examples/chapter-038/code-listing-38-2-Float-字段在-JPA-里的精度丢失.java"
+  },
+  {
+    "title": "代码清单38-3: BigDecimal 比较的正确姿势",
+    "lang": "java",
+    "chapter_file": "chapter-038.md",
+    "line": 46,
+    "extracted_file": "src\\代码清单38-3_ BigDecimal 比较的正确姿势.java",
+    "source": "code/expense-reimbursement/docs/book-examples/chapter-038/code-listing-38-3-BigDecimal-比较的正确姿势.java"
+  },
+  {
+    "title": "代码清单38-4: SELECT COALESCE(SUM(amount),",
+    "lang": "sql",
+    "chapter_file": "chapter-038.md",
+    "line": 57,
+    "extracted_file": "src\\代码清单38-4_ SELECT COALESCE(SUM(amount),.sql",
+    "source": "code/expense-reimbursement/docs/book-examples/chapter-038/code-listing-38-4-SELECT-COALESCE-SUM-amount.sql"
+  },
+  {
+    "title": "代码清单38-5: ReportService -- 按部门汇总已打款报销",
+    "lang": "java",
+    "chapter_file": "chapter-038.md",
+    "line": 65,
+    "extracted_file": "src\\代码清单38-5_ ReportService -- 按部门汇总已打款报销.java",
+    "source": "code/expense-reimbursement/backend/src/main/java/com/zcqiand/expense/service/ReportService.java"
+  },
+  {
+    "title": "代码清单38-6: public List<CrossSummary> cr",
+    "lang": "java",
+    "chapter_file": "chapter-038.md",
+    "line": 107,
+    "extracted_file": "src\\代码清单38-6_ public List_CrossSummary_ cr.java",
+    "source": "code/expense-reimbursement/docs/book-examples/chapter-038/code-listing-38-6-public-List-CrossSummary-cr.java"
+  },
+  {
+    "title": "代码清单38-7: public String exportCsv(List",
+    "lang": "java",
+    "chapter_file": "chapter-038.md",
+    "line": 151,
+    "extracted_file": "src\\代码清单38-7_ public String exportCsv(List.java",
+    "source": "code/expense-reimbursement/docs/book-examples/chapter-038/code-listing-38-7-public-String-exportCsv-List.java"
+  },
+  {
+    "title": "代码清单38-8: 报表索引设计",
+    "lang": "sql",
+    "chapter_file": "chapter-038.md",
+    "line": 182,
+    "extracted_file": "src\\代码清单38-8_ 报表索引设计.sql",
+    "source": "code/expense-reimbursement/docs/book-examples/chapter-038/code-listing-38-5-报表索引设计.sql"
+  },
+  {
+    "title": "代码清单38-9: PostgreSQL 物化视图做月汇总",
+    "lang": "sql",
+    "chapter_file": "chapter-038.md",
+    "line": 196,
+    "extracted_file": "src\\代码清单38-9_ PostgreSQL 物化视图做月汇总.sql",
+    "source": "code/expense-reimbursement/docs/book-examples/chapter-038/code-listing-38-6-PostgreSQL-物化视图做月汇总.sql"
+  },
+  {
+    "title": "代码清单38-10: 批处理任务每日刷新汇总表",
+    "lang": "java",
+    "chapter_file": "chapter-038.md",
+    "line": 220,
+    "extracted_file": "src\\代码清单38-10_ 批处理任务每日刷新汇总表.java",
+    "source": "code/expense-reimbursement/docs/book-examples/chapter-038/code-listing-38-7-批处理任务每日刷新汇总表.java"
+  },
+  {
+    "title": "代码清单38-11: 结构示意图",
+    "lang": "text",
+    "chapter_file": "chapter-038.md",
+    "line": 281,
+    "extracted_file": "src\\代码清单38-11_ 结构示意图.txt",
+    "source": "code/expense-reimbursement/docs/book-examples/chapter-038/code-listing-38-11-结构示意图.txt"
+  },
+  {
+    "title": "代码清单38-12: PermissionMatrixTest 32 个权限组合测试",
+    "lang": "java",
+    "chapter_file": "chapter-038.md",
+    "line": 302,
+    "extracted_file": "src\\代码清单38-12_ PermissionMatrixTest 32 个权限组合测试.java",
+    "source": "code/expense-reimbursement/docs/book-examples/chapter-038/code-listing-38-8-PermissionMatrixTest-32-个权限组合测试.java"
+  },
+  {
+    "title": "代码清单38-13: PermissionEvaluator",
+    "lang": "java",
+    "chapter_file": "chapter-038.md",
+    "line": 400,
+    "extracted_file": "src\\代码清单38-13_ PermissionEvaluator.java",
+    "source": "code/expense-reimbursement/docs/book-examples/shared/PermissionEvaluator.java"
+  },
+  {
+    "title": "代码清单38-14: ExpenseReportController",
+    "lang": "java",
+    "chapter_file": "chapter-038.md",
+    "line": 462,
+    "extracted_file": "src\\代码清单38-14_ ExpenseReportController.java",
+    "source": "code/expense-reimbursement/backend/src/main/java/com/zcqiand/expense/controller/ExpenseReportController.java"
+  },
+  {
+    "title": "代码清单38-15: @PreAuthorize 表达式全集",
+    "lang": "java",
+    "chapter_file": "chapter-038.md",
+    "line": 507,
+    "extracted_file": "src\\代码清单38-15_ @PreAuthorize 表达式全集.java",
+    "source": "code/expense-reimbursement/docs/book-examples/chapter-038/code-listing-38-11-@PreAuthorize-表达式全集.java"
+  },
+  {
+    "title": "代码清单38-16: @PostAuthorize 资源级判断",
+    "lang": "java",
+    "chapter_file": "chapter-038.md",
+    "line": 536,
+    "extracted_file": "src\\代码清单38-16_ @PostAuthorize 资源级判断.java",
+    "source": "code/expense-reimbursement/docs/book-examples/chapter-038/code-listing-38-12-@PostAuthorize-资源级判断.java"
+  },
+  {
+    "title": "代码清单38-17: @PostFilter 列表权限过滤",
+    "lang": "java",
+    "chapter_file": "chapter-038.md",
+    "line": 548,
+    "extracted_file": "src\\代码清单38-17_ @PostFilter 列表权限过滤.java",
+    "source": "code/expense-reimbursement/docs/book-examples/chapter-038/code-listing-38-13-@PostFilter-列表权限过滤.java"
+  },
+  {
+    "title": "代码清单38-18: public List<ExpenseReport> l",
+    "lang": "java",
+    "chapter_file": "chapter-038.md",
+    "line": 560,
+    "extracted_file": "src\\代码清单38-18_ public List_ExpenseReport_ l.java",
+    "source": "code/expense-reimbursement/docs/book-examples/chapter-038/code-listing-38-18-public-List-ExpenseReport-l.java"
+  },
+  {
+    "title": "代码清单38-19: AuditLogService.getReportTimeline",
+    "lang": "java",
+    "chapter_file": "chapter-038.md",
+    "line": 583,
+    "extracted_file": "src\\代码清单38-19_ AuditLogService.getReportTimeline.java",
+    "source": "code/expense-reimbursement/docs/book-examples/shared/AuditLogService.java"
+  },
+  {
+    "title": "代码清单38-20: audit_log 月度归档",
+    "lang": "sql",
+    "chapter_file": "chapter-038.md",
+    "line": 655,
+    "extracted_file": "src\\代码清单38-20_ audit_log 月度归档.sql",
+    "source": "code/expense-reimbursement/docs/book-examples/chapter-038/code-listing-38-15-audit_log-月度归档.sql"
+  },
+  {
+    "title": "代码清单38-21: 双写模式（业务事件 + 技术审计）",
+    "lang": "java",
+    "chapter_file": "chapter-038.md",
+    "line": 678,
+    "extracted_file": "src\\代码清单38-21_ 双写模式（业务事件 + 技术审计）.java",
+    "source": "code/expense-reimbursement/docs/book-examples/chapter-038/code-listing-38-16-双写模式-业务事件-+-技术审计.java"
+  },
+  {
+    "title": "代码清单38-22: 命令执行示例",
+    "lang": "bash",
+    "chapter_file": "chapter-038.md",
+    "line": 702,
+    "extracted_file": "src\\代码清单38-22_ 命令执行示例.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单38-23: ReportServiceIT 多维报表 + 权限集成测试",
+    "lang": "java",
+    "chapter_file": "chapter-038.md",
+    "line": 726,
+    "extracted_file": "src\\代码清单38-23_ ReportServiceIT 多维报表 + 权限集成测试.java",
+    "source": "code/expense-reimbursement/backend/src/main/java/com/zcqiand/expense/service/ReportService.java"
+  },
+  {
+    "title": "代码清单39-1: 首屏加载优化",
+    "lang": "typescript",
+    "chapter_file": "chapter-039.md",
+    "line": 42,
+    "extracted_file": "src\\代码清单39-1_ 首屏加载优化.ts",
+    "source": "code/expense-reimbursement/docs/book-examples/chapter-039/code-listing-39-1-首屏加载优化.ts"
+  },
+  {
+    "title": "代码清单39-2: frontend/package.json（核心依赖）",
+    "lang": "json",
+    "chapter_file": "chapter-039.md",
+    "line": 66,
+    "extracted_file": "src\\代码清单39-2_ frontend_package.json（核心依赖）.json",
+    "source": "code/expense-reimbursement/frontend/package.json"
+  },
+  {
+    "title": "代码清单39-3: 结构示意图",
+    "lang": "text",
+    "chapter_file": "chapter-039.md",
+    "line": 98,
+    "extracted_file": "src\\代码清单39-3_ 结构示意图.txt",
+    "source": "code/expense-reimbursement/frontend/package.json"
+  },
+  {
+    "title": "代码清单39-4: 同步 OpenAPI 类型",
+    "lang": "bash",
+    "chapter_file": "chapter-039.md",
+    "line": 132,
+    "extracted_file": "src\\代码清单39-4_ 同步 OpenAPI 类型.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单39-5: src/api/client.ts（openapi-fetch + JWT 拦截器）",
+    "lang": "typescript",
+    "chapter_file": "chapter-039.md",
+    "line": 144,
+    "extracted_file": "src\\代码清单39-5_ src_api_client.ts（openapi-fetch + JWT 拦截器）.ts",
+    "source": "code/expense-reimbursement/docs/book-examples/frontend/src/api/client.ts"
+  },
+  {
+    "title": "代码清单39-6: .github/workflows/ci.yml 的 contract-check job",
+    "lang": "yaml",
+    "chapter_file": "chapter-039.md",
+    "line": 186,
+    "extracted_file": "src\\代码清单39-6_ .github_workflows_ci.yml 的 contract-check job.yml",
+    "source": "code/expense-reimbursement/.github/workflows/ci.yml"
+  },
+  {
+    "title": "代码清单39-7: frontend/package.json 配套脚本",
+    "lang": "json",
+    "chapter_file": "chapter-039.md",
+    "line": 218,
+    "extracted_file": "src\\代码清单39-7_ frontend_package.json 配套脚本.json",
+    "source": "code/expense-reimbursement/frontend/package.json"
+  },
+  {
+    "title": "代码清单39-8: src/App.tsx（React Router 6 + 4 角色路由）",
+    "lang": "tsx",
+    "chapter_file": "chapter-039.md",
+    "line": 240,
+    "extracted_file": "src\\代码清单39-8_ src_App.tsx（React Router 6 + 4 角色路由）.txt",
+    "source": "code/expense-reimbursement/frontend/src/App.tsx"
+  },
+  {
+    "title": "代码清单39-9: src/pages/ManagerDashboard.tsx（经理待审批列表）",
+    "lang": "tsx",
+    "chapter_file": "chapter-039.md",
+    "line": 284,
+    "extracted_file": "src\\代码清单39-9_ src_pages_ManagerDashboard.tsx（经理待审批列表）.txt",
+    "source": "code/expense-reimbursement/docs/book-examples/frontend/src/pages/ManagerDashboard.tsx"
+  },
+  {
+    "title": "代码清单39-10: formatCNY 金额格式化工具",
+    "lang": "typescript",
+    "chapter_file": "chapter-039.md",
+    "line": 353,
+    "extracted_file": "src\\代码清单39-10_ formatCNY 金额格式化工具.ts",
+    "source": "code/expense-reimbursement/docs/book-examples/chapter-039/code-listing-39-9-formatCNY-金额格式化工具.ts"
+  },
+  {
+    "title": "代码清单39-11: src/pages/Login.tsx（Spring Security JWT 登录）",
+    "lang": "tsx",
+    "chapter_file": "chapter-039.md",
+    "line": 394,
+    "extracted_file": "src\\代码清单39-11_ src_pages_Login.tsx（Spring Security JWT 登录）.txt",
+    "source": "code/expense-reimbursement/docs/book-examples/frontend/src/pages/Login.tsx"
+  },
+  {
+    "title": "代码清单39-12: Spring Security Cookie 配置（HttpOnly + SameSite）",
+    "lang": "java",
+    "chapter_file": "chapter-039.md",
+    "line": 449,
+    "extracted_file": "src\\代码清单39-12_ Spring Security Cookie 配置（HttpOnly + SameSite）.java",
+    "source": "code/expense-reimbursement/docs/book-examples/chapter-039/code-listing-39-11-Spring-Security-Cookie-配置-HttpOnly-+-SameSite.java"
+  },
+  {
+    "title": "代码清单39-13: 命令执行示例",
+    "lang": "bash",
+    "chapter_file": "chapter-039.md",
+    "line": 481,
+    "extracted_file": "src\\代码清单39-13_ 命令执行示例.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单39-14: src/pages/AdminDashboard.tsx（管理员工作台入口）",
+    "lang": "tsx",
+    "chapter_file": "chapter-039.md",
+    "line": 510,
+    "extracted_file": "src\\代码清单39-14_ src_pages_AdminDashboard.tsx（管理员工作台入口）.txt",
+    "source": "code/expense-reimbursement/docs/book-examples/frontend/src/pages/AdminDashboard.tsx"
+  },
+  {
+    "title": "代码清单39-15: src/pages/admin/UserManagement.tsx（用户管理核心）",
+    "lang": "tsx",
+    "chapter_file": "chapter-039.md",
+    "line": 532,
+    "extracted_file": "src\\代码清单39-15_ src_pages_admin_UserManagement.tsx（用户管理核心）.txt",
+    "source": "code/expense-reimbursement/docs/book-examples/frontend/src/pages/admin/UserManagement.tsx"
+  },
+  {
+    "title": "代码清单39-16: AdminController.changeRole 写 audit_log",
+    "lang": "java",
+    "chapter_file": "chapter-039.md",
+    "line": 679,
+    "extracted_file": "src\\代码清单39-16_ AdminController.changeRole 写 audit_log.java",
+    "source": "code/expense-reimbursement/docs/book-examples/chapter-039/code-listing-39-14-AdminController.changeRole-写-audit_log.java"
+  },
+  {
+    "title": "代码清单40-1: 结构示意图",
+    "lang": "text",
+    "chapter_file": "chapter-040.md",
+    "line": 19,
+    "extracted_file": "src\\代码清单40-1_ 结构示意图.txt",
+    "source": "code/expense-reimbursement/docs/book-examples/chapter-040/code-listing-40-1-结构示意图.txt"
+  },
+  {
+    "title": "代码清单40-2: ExpenseServiceTest -- 状态机 + 审计",
+    "lang": "java",
+    "chapter_file": "chapter-040.md",
+    "line": 60,
+    "extracted_file": "src\\代码清单40-2_ ExpenseServiceTest -- 状态机 + 审计.java",
+    "source": "code/expense-reimbursement/backend/src/main/java/com/zcqiand/expense/service/ExpenseService.java"
+  },
+  {
+    "title": "代码清单40-3: ApprovalOpinionServiceTest -- LLM 集成（@MockBean）",
+    "lang": "java",
+    "chapter_file": "chapter-040.md",
+    "line": 109,
+    "extracted_file": "src\\代码清单40-3_ ApprovalOpinionServiceTest -- LLM 集成（@MockBean）.java",
+    "source": "code/expense-reimbursement/backend/src/main/java/com/zcqiand/expense/service/ApprovalOpinionService.java"
+  },
+  {
+    "title": "代码清单40-4: ExpenseReportControllerSecurityTest（@WebMvcTest）",
+    "lang": "java",
+    "chapter_file": "chapter-040.md",
+    "line": 154,
+    "extracted_file": "src\\代码清单40-4_ ExpenseReportControllerSecurityTest（@WebMvcTest）.java",
+    "source": "code/expense-reimbursement/backend/src/main/java/com/zcqiand/expense/controller/ExpenseReportController.java"
+  },
+  {
+    "title": "代码清单40-5: ExpenseServiceApprovalTest（审批引擎完整覆盖）",
+    "lang": "java",
+    "chapter_file": "chapter-040.md",
+    "line": 188,
+    "extracted_file": "src\\代码清单40-5_ ExpenseServiceApprovalTest（审批引擎完整覆盖）.java",
+    "source": "code/expense-reimbursement/backend/src/main/java/com/zcqiand/expense/service/ExpenseService.java"
+  },
+  {
+    "title": "代码清单40-6: .github/workflows/ci.yml（backend + frontend 双 job）",
+    "lang": "yaml",
+    "chapter_file": "chapter-040.md",
+    "line": 444,
+    "extracted_file": "src\\代码清单40-6_ .github_workflows_ci.yml（backend + frontend 双 job）.yml",
+    "source": "code/expense-reimbursement/.github/workflows/ci.yml"
+  },
+  {
+    "title": "代码清单40-7: ci.yml 高级配置（4 项增强）",
+    "lang": "yaml",
+    "chapter_file": "chapter-040.md",
+    "line": 506,
+    "extracted_file": "src\\代码清单40-7_ ci.yml 高级配置（4 项增强）.yml",
+    "source": "code/expense-reimbursement/docs/book-examples/chapter-040/code-listing-40-6-ci.yml-高级配置-4-项增强.yml"
+  },
+  {
+    "title": "代码清单40-8: spring:",
+    "lang": "yaml",
+    "chapter_file": "chapter-040.md",
+    "line": 628,
+    "extracted_file": "src\\代码清单40-8_ spring_.yml",
+    "source": "code/expense-reimbursement/docs/book-examples/chapter-040/code-listing-40-8-spring.yml"
+  },
+  {
+    "title": "代码清单40-9: spring:",
+    "lang": "yaml",
+    "chapter_file": "chapter-040.md",
+    "line": 643,
+    "extracted_file": "src\\代码清单40-9_ spring_.yml",
+    "source": "code/expense-reimbursement/docs/book-examples/chapter-040/code-listing-40-9-spring.yml"
+  },
+  {
+    "title": "代码清单40-10: spring:",
+    "lang": "yaml",
+    "chapter_file": "chapter-040.md",
+    "line": 653,
+    "extracted_file": "src\\代码清单40-10_ spring_.yml",
+    "source": "code/expense-reimbursement/docs/book-examples/chapter-040/code-listing-40-10-spring.yml"
+  },
+  {
+    "title": "代码清单40-11: 命令执行示例",
+    "lang": "bash",
+    "chapter_file": "chapter-040.md",
+    "line": 672,
+    "extracted_file": "src\\代码清单40-11_ 命令执行示例.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单40-12: .env.example（生产环境必填变量清单）",
+    "lang": "bash",
+    "chapter_file": "chapter-040.md",
+    "line": 714,
+    "extracted_file": "src\\代码清单40-12_ .env.example（生产环境必填变量清单）.sh",
+    "source": "code/expense-reimbursement/.env.example"
+  },
+  {
+    "title": "代码清单40-13: docker-compose.prod.yml（后端 + nginx + postgres）",
+    "lang": "yaml",
+    "chapter_file": "chapter-040.md",
+    "line": 740,
+    "extracted_file": "src\\代码清单40-13_ docker-compose.prod.yml（后端 + nginx + postgres）.yml",
+    "source": "code/expense-reimbursement/docs/book-examples/docker-compose.prod.yml"
+  },
+  {
+    "title": "代码清单40-14: nginx.conf（TLS 终止 + 反向代理 + 静态文件）",
+    "lang": "nginx",
+    "chapter_file": "chapter-040.md",
+    "line": 797,
+    "extracted_file": "src\\代码清单40-14_ nginx.conf（TLS 终止 + 反向代理 + 静态文件）.txt",
+    "source": "code/expense-reimbursement/docs/book-examples/nginx.conf"
+  },
+  {
+    "title": "代码清单40-15: 每日凌晨 2 点 pg_dump 备份到 S3",
+    "lang": "bash",
+    "chapter_file": "chapter-040.md",
+    "line": 846,
+    "extracted_file": "src\\代码清单40-15_ 每日凌晨 2 点 pg_dump 备份到 S3.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单40-16: ExpenseRepositoryIT（@Testcontainers 真实 PostgreSQL）",
+    "lang": "java",
+    "chapter_file": "chapter-040.md",
+    "line": 875,
+    "extracted_file": "src\\代码清单40-16_ ExpenseRepositoryIT（@Testcontainers 真实 PostgreSQL）.java",
+    "source": "code/expense-reimbursement/docs/book-examples/chapter-040/code-listing-40-11-ExpenseRepositoryIT-@Testcontainers-真实-PostgreSQL.java"
+  },
+  {
+    "title": "代码清单40-17: // 反例: 每次测试方法启停容器（20 个测试 = 2",
+    "lang": "java",
+    "chapter_file": "chapter-040.md",
+    "line": 915,
+    "extracted_file": "src\\代码清单40-17_ __ 反例_ 每次测试方法启停容器（20 个测试 = 2.java",
+    "source": "code/expense-reimbursement/docs/book-examples/chapter-040/code-listing-40-17-反例-每次测试方法启停容器-20-个测试-=-2.java"
+  },
+  {
+    "title": "代码清单40-18: // 反例: 用完整镜像, 拉取 30 秒",
+    "lang": "java",
+    "chapter_file": "chapter-040.md",
+    "line": 929,
+    "extracted_file": "src\\代码清单40-18_ __ 反例_ 用完整镜像, 拉取 30 秒.java",
+    "source": "code/expense-reimbursement/docs/book-examples/chapter-040/code-listing-40-18-反例-用完整镜像-拉取-30-秒.java"
+  },
+  {
+    "title": "代码清单40-19: Testcontainers 并行测试配置",
+    "lang": "java",
+    "chapter_file": "chapter-040.md",
+    "line": 941,
+    "extracted_file": "src\\代码清单40-19_ Testcontainers 并行测试配置.java",
+    "source": "code/expense-reimbursement/docs/book-examples/chapter-040/code-listing-40-12-Testcontainers-并行测试配置.java"
+  },
+  {
+    "title": "代码清单40-20: pom.xml Surefire 并行测试配置",
+    "lang": "xml",
+    "chapter_file": "chapter-040.md",
+    "line": 975,
+    "extracted_file": "src\\代码清单40-20_ pom.xml Surefire 并行测试配置.xml",
+    "source": "code/expense-reimbursement/backend/pom.xml"
+  },
+  {
+    "title": "代码清单40-21: JaCoCo 70%/60% 门禁配置",
+    "lang": "xml",
+    "chapter_file": "chapter-040.md",
+    "line": 1027,
+    "extracted_file": "src\\代码清单40-21_ JaCoCo 70%_60% 门禁配置.xml",
+    "source": "code/expense-reimbursement/docs/book-examples/chapter-040/code-listing-40-14-JaCoCo-70%-60%-门禁配置.xml"
+  },
+  {
+    "title": "代码清单40-22: 命令执行示例",
+    "lang": "bash",
+    "chapter_file": "chapter-040.md",
+    "line": 1069,
+    "extracted_file": "src\\代码清单40-22_ 命令执行示例.sh",
+    "source": null
+  }
+]

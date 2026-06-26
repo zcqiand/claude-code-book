@@ -1,0 +1,12 @@
+{
+  "autoMode": {
+    "allow": [
+      "$defaults",
+      "Deploying to the staging namespace is allowed: staging is isolated from production"
+    ],
+    "soft_deny": [
+      "$defaults",
+      "Never modify files under infra/terraform/prod/"
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "scripts": {
+    "openapi:sync": "openapi-typescript openapi.json -o src/api/types.ts",
+    "openapi:check": "openapi-typescript openapi.json -o src/api/types.generated.ts && diff -q src/api/types.ts src/api/types.generated.ts",
+    "prebuild": "npm run openapi:check"
+  }
+}
