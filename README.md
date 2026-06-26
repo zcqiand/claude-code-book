@@ -28,20 +28,25 @@
 
 ## 代码清单说明
 
-本目录包含从书籍章节中提取的 96 个代码示例文件，涵盖 Claude Code 全部核心知识点。
+本目录包含从书籍章节中提取的 252 个代码片段文件，涵盖 Claude Code 全部核心知识点。
 
 ### 📊 代码统计
 
-- **总文件数**: 96 个
-- **涉及章节**: 第 1-47 章
+- **总块数**: 252 个
+- **涉及章节**: 第 1-40 章
 
 ### 📋 按编程语言分类
 
-| 语言       | 说明                        |
-| ---------- | --------------------------- |
-| Python     | 后端脚本、SDK示例、数据处理 |
-| TypeScript | SDK 使用、类型定义          |
-| Shell      | CLI 命令、配置脚本          |
+| 语言 | 块数 | 说明 |
+|------|------|------|
+| Java | 71 | 财务报销系统后端（Spring Boot）|
+| Bash | 57 | CLI 命令、配置脚本、Docker |
+| Python | 33 | RPG 游戏、数据处理 |
+| YAML | 12 | GitHub Actions、配置文件 |
+| SQL | 11 | Flyway 迁移脚本 |
+| JSON | 8 | 配置文件、API Schema |
+| TypeScript | 6 | React 前端类型定义 |
+| TSX | 5 | React 组件 |
 
 ### 📂 章节覆盖
 
@@ -49,7 +54,16 @@
 - **第 12-21 章**: 命令、技能与集成生态
 - **第 22-31 章**: SDK、工程实践与企业集成
 - **第 32-39 章**: 案例一：文字冒险 RPG 游戏
-- **第 40-47 章**: 案例二：财务报销流程系统
+- **第 40 章**: 案例二：财务报销流程系统
+
+### 🗂️ 配套案例仓库
+
+本书两个配套案例均为**独立可运行**的完整项目，代码即书正文对应的真实实现：
+
+| 案例 | 技术栈 | 仓库地址 |
+|------|--------|---------|
+| 文字冒险 RPG 游戏 | Python 3.10+ / 状态机 / 数据驱动战斗 / 动态叙事 | [zcqiand/text-adventure-rpg](https://github.com/zcqiand/text-adventure-rpg) |
+| 财务报销流程系统 | Java 21 / Spring Boot 3.3 / PostgreSQL 16 / React 18 / Docker Compose | [zcqiand/expense-reimbursement](https://github.com/zcqiand/expense-reimbursement) |
 
 ## 如何使用代码
 
@@ -64,18 +78,26 @@
 **Python 代码**:
 
 ```bash
-python src/chapter22_main.py
+cd src
+python "代码清单21-2_ Python SDK 最小代理示例.py"
 ```
 
 **TypeScript 代码**:
 
 ```bash
-npx ts-node src/chapter23_sdk_example.ts
+cd src
+npx ts-node "代码清单23-2_ TypeScript SDK 流式输出.ts"
+```
+
+**Bash 脚本**:
+
+```bash
+bash "代码清单1-1_ macOS _ Linux _ WSL 安装命令.sh"
 ```
 
 ### 代码说明
 
-每个代码文件都包含清晰的命名和来源注释。
+每个代码文件都包含从对应章节提取的完整可运行代码，文件名格式为 `代码清单{章号}-{描述}.{扩展名}`。
 
 ## 配套资源
 
@@ -90,6 +112,6 @@ npx ts-node src/chapter23_sdk_example.ts
 
 ---
 
-**最后更新**: 2026年6月2日
+**最后更新**: 2026年6月27日
 **书籍版本**: 1.0
 **代码来源**: [../chapters](../chapters/)
