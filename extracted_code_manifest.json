@@ -12,7 +12,7 @@
     "lang": "powershell",
     "chapter_file": "chapter-001.md",
     "line": 154,
-    "extracted_file": "src\\代码清单1-2_ Windows PowerShell 安装命令.txt",
+    "extracted_file": "src\\代码清单1-2_ Windows PowerShell 安装命令.ps1",
     "source": null
   },
   {
@@ -1052,7 +1052,7 @@
     "lang": "toml",
     "chapter_file": "chapter-033.md",
     "line": 124,
-    "extracted_file": "src\\代码清单33-3_ pyproject.toml 入口声明.txt",
+    "extracted_file": "src\\代码清单33-3_ pyproject.toml 入口声明.toml",
     "source": "code/text-adventure-rpg/pyproject.toml"
   },
   {
@@ -1772,7 +1772,7 @@
     "lang": "tsx",
     "chapter_file": "chapter-039.md",
     "line": 240,
-    "extracted_file": "src\\代码清单39-8_ src_App.tsx（React Router 6 + 4 角色路由）.txt",
+    "extracted_file": "src\\代码清单39-8_ src_App.tsx（React Router 6 + 4 角色路由）.tsx",
     "source": "code/expense-reimbursement/frontend/src/App.tsx"
   },
   {
@@ -1780,7 +1780,7 @@
     "lang": "tsx",
     "chapter_file": "chapter-039.md",
     "line": 284,
-    "extracted_file": "src\\代码清单39-9_ src_pages_ManagerDashboard.tsx（经理待审批列表）.txt",
+    "extracted_file": "src\\代码清单39-9_ src_pages_ManagerDashboard.tsx（经理待审批列表）.tsx",
     "source": "code/expense-reimbursement/docs/book-examples/frontend/src/pages/ManagerDashboard.tsx"
   },
   {
@@ -1796,7 +1796,7 @@
     "lang": "tsx",
     "chapter_file": "chapter-039.md",
     "line": 394,
-    "extracted_file": "src\\代码清单39-11_ src_pages_Login.tsx（Spring Security JWT 登录）.txt",
+    "extracted_file": "src\\代码清单39-11_ src_pages_Login.tsx（Spring Security JWT 登录）.tsx",
     "source": "code/expense-reimbursement/docs/book-examples/frontend/src/pages/Login.tsx"
   },
   {
@@ -1820,7 +1820,7 @@
     "lang": "tsx",
     "chapter_file": "chapter-039.md",
     "line": 510,
-    "extracted_file": "src\\代码清单39-14_ src_pages_AdminDashboard.tsx（管理员工作台入口）.txt",
+    "extracted_file": "src\\代码清单39-14_ src_pages_AdminDashboard.tsx（管理员工作台入口）.tsx",
     "source": "code/expense-reimbursement/docs/book-examples/frontend/src/pages/AdminDashboard.tsx"
   },
   {
@@ -1828,7 +1828,7 @@
     "lang": "tsx",
     "chapter_file": "chapter-039.md",
     "line": 532,
-    "extracted_file": "src\\代码清单39-15_ src_pages_admin_UserManagement.tsx（用户管理核心）.txt",
+    "extracted_file": "src\\代码清单39-15_ src_pages_admin_UserManagement.tsx（用户管理核心）.tsx",
     "source": "code/expense-reimbursement/docs/book-examples/frontend/src/pages/admin/UserManagement.tsx"
   },
   {
@@ -1948,7 +1948,7 @@
     "lang": "nginx",
     "chapter_file": "chapter-040.md",
     "line": 797,
-    "extracted_file": "src\\代码清单40-14_ nginx.conf（TLS 终止 + 反向代理 + 静态文件）.txt",
+    "extracted_file": "src\\代码清单40-14_ nginx.conf（TLS 终止 + 反向代理 + 静态文件）.conf",
     "source": "code/expense-reimbursement/docs/book-examples/nginx.conf"
   },
   {
