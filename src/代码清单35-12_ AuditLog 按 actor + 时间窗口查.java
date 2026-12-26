@@ -1,2 +1,0 @@
-@Query("SELECT a FROM AuditLog a WHERE a.actorId = :actorId AND a.actedAt >= :since ORDER BY a.actedAt DESC")
-List<AuditLog> findRecentByActor(@Param("actorId") Long actorId, @Param("since") Instant since);

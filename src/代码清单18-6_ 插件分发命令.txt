@@ -1,8 +1,0 @@
-
-# 从 Git 仓库安装（团队内部）
-/plugin install my-plugin@git+https://github.com/my-team/my-plugin.git
-
-# 更新插件
-/plugin update my-plugin
-
-# 查看 /help 确认技能已加载

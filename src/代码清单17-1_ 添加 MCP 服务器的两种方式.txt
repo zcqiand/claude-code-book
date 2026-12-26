@@ -1,6 +1,0 @@
-
-# 方式一：交互式添加（Claude Code 会逐步提示）
-claude mcp add
-
-# 方式二：直接添加（一步到位）
-claude mcp add --transport http github https://api.githubcopilot.com/mcp/

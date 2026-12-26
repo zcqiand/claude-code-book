@@ -46,6 +46,6 @@ bash "src/代码清单2-2_ 非交互模式示例.sh"
 
 ```
 src/
-├── 代码清单1-* … 代码清单40-*   # Capítulos 1-40, 252 archivos de listado en total (nombrados 「代码清单N-M_ 描述.扩展名」, es decir, ListadoN-M_ descripción.extensión)
+├── 代码清单1-* … 代码清单40-*   # Capítulos 1-40, 149 archivos de listado en total (nombrados 「代码清单N-M_ 描述.扩展名」, es decir, ListadoN-M_ descripción.extensión)
 └── extracted_code_manifest.json   # Índice de todos los listados (title/lang/chapter_file/line/extracted_file/source)
 ```

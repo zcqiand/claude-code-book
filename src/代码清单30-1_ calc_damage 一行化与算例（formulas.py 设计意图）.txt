@@ -1,9 +1,0 @@
-calc_damage(attacker_atk, defender_def, variance=0.0)
-    = max(1, attacker_atk - defender_def)        # 减法公式 + 下限 1：防御再高也至少掉 1 血
-    [variance>0 时在 ±variance 区间随机缩放]     # 默认 0：同输入同输出，平衡阶段才能写确定性断言
-
-# 已验证算例（variance=0，全部确定性）
-calc_damage(22, 5)   == 17   # 盗贼 ATK22 打灰狼 DEF5
-calc_damage(12, 9)   == 3    # 灰狼 ATK12 反击盗贼 DEF9
-calc_damage(1, 99)   == 1    # 极端低攻：下限 1 兜底
-calc_damage(14+12,5) == 21   # 法师技能（atk+12 加成）打灰狼

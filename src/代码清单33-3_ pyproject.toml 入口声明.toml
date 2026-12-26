@@ -1,6 +1,0 @@
-[project.scripts]
-text-rpg = "text_adventure_rpg.__main__:main"
-text-full-rpg = "text_adventure_rpg.game:main"
-
-[tool.hatch.build.targets.wheel]
-packages = ["src/text_adventure_rpg"]

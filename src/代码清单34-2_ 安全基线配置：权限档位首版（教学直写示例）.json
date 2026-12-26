@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "deny": [
+      "Bash(rm -rf:*)",
+      "Read(./.env*)",
+      "Write(src/lib/auth/**)",
+      "Write(src/lib/token/**)"
+    ],
+    "ask": [
+      "Bash(npm install:*)",
+      "Bash(git push:*)"
+    ]
+  }
+}

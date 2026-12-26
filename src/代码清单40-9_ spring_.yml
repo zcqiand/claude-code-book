@@ -1,7 +1,0 @@
-spring:
-  datasource:
-    url: jdbc:h2:mem:test;MODE=PostgreSQL                 -- H2 内存库（PostgreSQL 兼容模式）
-  jpa:
-    hibernate.ddl-auto: create-drop                     -- 测试可以自动建表
-ocr:
-  use-claude: false

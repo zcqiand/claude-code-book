@@ -1,0 +1,27 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "npm run lint",
+            "description": "每次编辑后自动跑 lint 校验"
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "npm run build",
+            "description": "每轮收工前自动跑全量构建"
+          }
+        ]
+      }
+    ]
+  }
+}

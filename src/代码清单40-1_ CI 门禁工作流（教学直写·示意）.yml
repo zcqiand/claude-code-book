@@ -1,0 +1,37 @@
+# CI 门禁工作流（教学直写·示意）——巡检与审查拦在合入之前，不绿不放行
+name: 门禁
+on: pull_request
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    steps:
+      # 一、提交纪律检查：校验提交信息口径与切法（回指第 32 章提交规范卡）
+      - name: 提交纪律检查
+        run: |
+          git log --format=%s origin/${{ github.base_ref }}..HEAD \
+            | grep -Eq '^(feat|fix|test|docs)(\(.+\))?: ' \
+            || { echo "提交信息不符第 32 章提交规范卡口径"; exit 1; }
+      # 二、headless 审查 diff：无头模式（第 24 章）审本 PR diff，
+      # 审出越界改动即非零退出；凭据经环境变量注入，密钥不落地（第 37 章）
+      - name: headless 审查 diff
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.CLAUDE_API_KEY }}
+        run: |
+          git diff origin/${{ github.base_ref }}...HEAD > pr.diff
+          claude -p "审查 pr.diff：改动是否越出本 PR 声明的边界，越界逐条列出；干净则在输出末行打印 [PATROL:CLEAN]" \
+            --max-turns 8 > review.md
+          # 判红看哨兵不看子串：输出里约定一行成功哨兵，干净才打印；有哨兵=绿，无哨兵=红，宁可误拦不可错放
+          grep -q '^\[PATROL:CLEAN\]' review.md || exit 1
+      # 三、批量巡检：流水线触发第 39 章 nightly_patrol，四枚巡检项
+      # （M00.F02.I06 邀请成员 / M00.F02.I08 状态切换 /
+      #   M01.F01.I01 当前用户 whoami / M01.F03.I02 切换当前租户）
+      # 逐项断言越权访问被拒，任一判红即非零退出
+      - name: 批量巡检
+        env:
+          PATROL_TOKEN: ${{ secrets.PATROL_TOKEN }}
+        run: python scripts/nightly_patrol.py
+      # 四、阻断说明：任一步非零退出，本 job 即红、合入被拦；
+      # 四步全绿才放行（成本读数走第 25 章追踪口径）
+      - name: 门禁汇总
+        if: always()
+        run: echo "不绿不放行；红步详情见上方日志与产物"

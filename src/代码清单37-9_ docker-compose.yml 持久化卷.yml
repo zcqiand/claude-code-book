@@ -1,7 +1,0 @@
-services:
-  backend:
-    volumes:
-      - expense-uploads:/app/uploads                            -- 票据文件持久化
-volumes:
-  expense-uploads:
-    driver: local

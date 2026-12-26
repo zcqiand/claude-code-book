@@ -1,1 +1,0 @@
-claude mcp add --transport stdio --env DSN='postgresql://user:password@host:5432/database' db -- npx -y @bytebase/dbhub

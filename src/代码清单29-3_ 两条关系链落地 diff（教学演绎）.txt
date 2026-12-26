@@ -1,0 +1,18 @@
+  -- 检测能力域：专项、项目两张主表已在库中，本批补两条关系链
++ CREATE TABLE inspection_object_standards (
++   inspection_object_code    TEXT NOT NULL REFERENCES inspection_objects (code)
++                             ON DELETE CASCADE,
++   inspection_standard_code  TEXT NOT NULL REFERENCES inspection_standards (code)
++                             ON DELETE CASCADE,
++   role                      TEXT NOT NULL,
++   PRIMARY KEY (inspection_object_code, inspection_standard_code, role)
++ );
++
++ CREATE TABLE inspection_object_parameters (
++   inspection_object_code    TEXT NOT NULL REFERENCES inspection_objects (code)
++                             ON DELETE CASCADE,
++   inspection_parameter_code TEXT NOT NULL REFERENCES inspection_parameters (code)
++                             ON DELETE CASCADE,
++   qualification_level       TEXT NOT NULL DEFAULT 'QUALIFIED',
++   PRIMARY KEY (inspection_object_code, inspection_parameter_code)
++ );
